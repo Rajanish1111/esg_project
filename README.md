@@ -1,4 +1,4 @@
-# ESG Data Analysis Dashboard 📊
+# ESG Data Analysis Dashboard 
 
 ## Overview
 
@@ -6,14 +6,14 @@ This project is an interactive web application built with Streamlit to visualize
 
 
 
-## Features ✨
+## Features 
 
 * **Interactive Dashboard**: A user-friendly interface to view complex ESG data.
 * **Company-Specific Analysis**: Select specific companies to view their detailed ESG score breakdown (Environmental, Social, and Governance pillars).
 * **Sector Comparison**: Compare ESG performance of companies within the same industry or sector.
 * **Data Visualization**: Includes various plots and charts to represent trends and comparisons effectively.
 
-## Tech Stack 💻
+## Tech Stack 
 
 * **Language**: Python
 * **Web Framework**: Streamlit
