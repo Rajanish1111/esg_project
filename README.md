@@ -42,7 +42,7 @@ To run this project locally, please follow the steps below:
     ```
 
 3.  **Install the required dependencies:**
-    *(First, make sure you have a `requirements.txt` file. If not, you can create one by running `pip freeze > requirements.txt` in your terminal.)*
+    *(First, make sure you have a requirements.txt file. If not, you can create one by running pip freeze > requirements.txt in your terminal.)*
     ```bash
     pip install -r requirements.txt
     ```
