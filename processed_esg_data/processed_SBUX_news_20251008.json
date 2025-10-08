@@ -1,0 +1,52 @@
+[
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Fahad Saleem",
+        "title": "Analyst Says Starbucks (SBUX) is Taking ‘Necessary Actions’ for Turnaround",
+        "description": "We recently published 10 Stocks to Watch Ahead of Q3 Earnings Season. Starbucks Corp (NASDAQ:SBUX) is one of the stocks that Wall Street analysts are...",
+        "url": "https://finance.yahoo.com/news/analyst-says-starbucks-sbux-taking-132236791.html",
+        "publishedAt": "2025-10-03T13:22:36Z",
+        "cleaned_text": "analyst says starbucks sbux taking necessary actions turnaround recently published stocks watch ahead q earnings season starbucks corp nasdaqsbux one stocks wall street analysts discussing days andrew charles td cowe chars",
+        "sentiment_polarity": 0.0
+    },
+    {
+        "source": "Barchart.com",
+        "author": "Rich Asplund",
+        "title": "Stocks Settle Higher as Chip Makers and AI Infrastructure Stocks Rally",
+        "description": "The S&P 500 Index ($SPX ) (SPY ) on Thursday closed up +0.06%, the Dow Jones Industrials Index ($DOWI ) (DIA ) closed up +0.17%, and the Nasdaq 100 Index...",
+        "url": "https://www.barchart.com/story/news/35200263/stocks-settle-higher-as-chip-makers-and-ai-infrastructure-stocks-rally",
+        "publishedAt": "2025-10-02T20:35:00Z",
+        "cleaned_text": "stocks settle higher chip makers ai infrastructure stocks rally sampp index spx spy thursday closed dow jones industrials index dowi dia closed nasdaq index iuxx qqq closed december em chars",
+        "sentiment_polarity": -0.012500000000000004
+    },
+    {
+        "source": "Barchart.com",
+        "author": "Rich Asplund",
+        "title": "Stocks Turn Mixed as Bond Yields Climb",
+        "description": "The S&P 500 Index ($SPX ) (SPY ) today is down -0.10%, the Dow Jones Industrials Index ($DOWI ) (DIA ) is down -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ...",
+        "url": "https://www.barchart.com/story/news/35193319/stocks-turn-mixed-as-bond-yields-climb",
+        "publishedAt": "2025-10-02T15:11:06Z",
+        "cleaned_text": "stocks turn mixed bond yields climb sampp index spx spy today dow jones industrials index dowi dia nasdaq index iuxx qqq december emini sampp fu chars",
+        "sentiment_polarity": 0.0
+    },
+    {
+        "source": "Financial Post",
+        "author": "Bloomberg News",
+        "title": "Coffee rises to two-week high as dry weather lingers in Brazil",
+        "description": "Arabica coffee futures climbed in New York as dry weather in top grower Brazil continues to stoke bullish sentiment. Find out more here",
+        "url": "https://financialpost.com/commodities/coffee-rises-dry-weather-lingers-brazil",
+        "publishedAt": "2025-10-03T20:20:01Z",
+        "cleaned_text": "coffee rises twoweek high dry weather lingers brazil arabica coffee futures climbed new york dry weather top grower brazil continues stoke bullish sentiment content reserved subscribers subscribe read latest n chars",
+        "sentiment_polarity": 0.19383838383838384
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Nestle (OTCMKTS:NSRGY) versus Synergy CHC (NASDAQ:SNYR) Financial Survey",
+        "description": "Nestle (OTCMKTS:NSRGY – Get Free Report) and Synergy CHC (NASDAQ:SNYR – Get Free Report) are both consumer staples companies, but which is the superior investment? We will compare the two businesses based on the strength of their institutional ownership, valu…",
+        "url": "https://www.etfdailynews.com/2025/10/05/nestle-otcmktsnsrgy-versus-synergy-chc-nasdaqsnyr-financial-survey/",
+        "publishedAt": "2025-10-05T06:08:45Z",
+        "cleaned_text": "nestle otcmktsnsrgy versus synergy chc nasdaqsnyr financial survey nestle otcmktsnsrgy get free report synergy chc nasdaqsnyr get free report consumer staples companies superior investment compare two businesses chars",
+        "sentiment_polarity": 0.375
+    }
+]

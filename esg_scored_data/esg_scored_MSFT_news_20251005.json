@@ -1,0 +1,1802 @@
+[
+    {
+        "source": "Techmeme.com",
+        "author": null,
+        "title": "Microsoft has committed $33B+ to neocloud providers; sources: its $19.4B Nebius deal will provide computing power for creating LLMs and a consumer AI assistant (Brody Ford/Bloomberg)",
+        "description": "Brody Ford / Bloomberg:\nMicrosoft has committed $33B+ to neocloud providers; sources: its $19.4B Nebius deal will provide computing power for creating LLMs and a consumer AI assistant  —  Microsoft Corp.'s deal with neocloud company Nebius Group NV will provi…",
+        "url": "https://www.techmeme.com/251002/p26",
+        "publishedAt": "2025-10-02T18:25:01Z",
+        "cleaned_text": "microsoft committed b neocloud providers sources b nebius deal provide computing power creating llms consumer ai assistant brody fordbloomberg page techmeme archive page shows site appeared pm et october current version site always available home page vi chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "The Verge",
+        "author": "Tina Nguyen",
+        "title": "TikTok, #freedom edition",
+        "description": "Hello and welcome to Regulator. Today is the last day of The Verge's very good subscription sale: $4 for a month and $35 for the year, for full access to the entire site. Don't delay! When we launched Regulator two months ago, the premise was that I'd write a…",
+        "url": "https://www.theverge.com/regulator-newsletter/789100/tiktok-portland-jimmy-kimmel-regulator",
+        "publishedAt": "2025-09-30T21:00:08Z",
+        "cleaned_text": "tiktok freedom edition plus happens donald trump faces portland city angry angry libs plus happens donald trump faces portland city chars",
+        "sentiment_polarity": -0.5,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "MarketWatch",
+        "author": "Isabel Wang",
+        "title": "Magnificence beyond the Magnificent 7? Here’s the next generation of AI winners powering the stock market.",
+        "description": "Wall Street’s tech darlings are losing their shine in 2025, as a new class of large-cap companies — particularly Broadcom, Oracle and Palantir — is rewriting...",
+        "url": "https://www.marketwatch.com/story/magnificence-beyond-the-magnificent-7-heres-the-next-generation-of-ai-winners-powering-the-stock-market-c87e9e66",
+        "publishedAt": "2025-10-03T11:30:00Z",
+        "cleaned_text": "magnificence beyond magnificent heres next generation ai winners powering stock market new wave ai winners propelling stock market fresh records getty imagesistock wall streets tech darlings losing shine new class largecap companies parti chars",
+        "sentiment_polarity": 0.3145454545454546,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Fahad Saleem",
+        "title": "Was This Analyst Right About Microsoft (MSFT)?",
+        "description": "We recently published 10 AI Analyst Calls You Should Pay Attention To. Microsoft Corp (NASDAQ:MSFT) is one of the stocks analysts were recently talking about...",
+        "url": "https://finance.yahoo.com/news/analyst-microsoft-msft-202157480.html",
+        "publishedAt": "2025-10-01T20:21:57Z",
+        "cleaned_text": "analyst right microsoft msft recently published ai analyst calls pay attention microsoft corp nasdaqmsft one stocks analysts recently talking seth basham director equity researc chars",
+        "sentiment_polarity": 0.09523809523809523,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Brody Ford",
+        "title": "Microsoft Bets $33 Billion on Neoclouds like Nebius to Ease AI Crunch",
+        "description": "As part of the deal, Microsoft will get access to more than 100,000 of Nvidia Corp.’s latest GB300 chips, said the people, who requested anonymity to discuss...",
+        "url": "https://finance.yahoo.com/news/microsoft-bets-33-billion-neoclouds-100000431.html",
+        "publishedAt": "2025-10-02T10:00:00Z",
+        "cleaned_text": "microsoft bets billion neoclouds like nebius ease ai crunch bloomberg microsoft corps deal neocloud company nebius group nv provide computing power internal teams creating large language models consumer ai assistant according peop chars",
+        "sentiment_polarity": 0.10714285714285714,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Ryan Vlastelica",
+        "title": "Amazon’s Stock Appeal Hit by Intensifying Cloud Competition",
+        "description": "The proliferation of artificial intelligence has led to an explosion of demand for cloud hyperscalers, where Amazon Web Services has the biggest market share...",
+        "url": "https://finance.yahoo.com/news/amazon-stock-appeal-hit-intensifying-133929815.html",
+        "publishedAt": "2025-10-02T13:39:29Z",
+        "cleaned_text": "amazons stock appeal hit intensifying cloud competition aws accounted half amazons operating profit second quarter bloomberg amazoncom incs cloudcomputing business helped propel shares almost two decades chars",
+        "sentiment_polarity": -0.08333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Digitimes",
+        "author": "Jingyue Hsiao",
+        "title": "Microsoft invests in Nebius to expand AI computing capacity",
+        "description": "Microsoft Corp. has entered a US$19.4 billion partnership with Nebius, a Neocloud provider, to secure over 100,000 Nvidia GPUs. This agreement is intended to enhance Microsoft's large language model (LLM) and artificial intelligence (AI) assistant development…",
+        "url": "https://www.digitimes.com/news/a20251003PD232/microsoft-cloud-computing-infrastructure-capacity.html",
+        "publishedAt": "2025-10-03T04:59:31Z",
+        "cleaned_text": "microsoft invests nebius expand ai computing capacity save user id password subscribers prefer save login information enter user id password time visit site activate function chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Maham Fatima",
+        "title": "NICE Ltd. Taps Microsoft Veteran Jeff Comstock as President of CX Product & Technology",
+        "description": "NICE Ltd. (NASDAQ:NICE) is one of the most undervalued technology stocks to buy according to analysts. On September 26, NICE announced the appointment of...",
+        "url": "https://finance.yahoo.com/news/nice-ltd-taps-microsoft-veteran-093334998.html",
+        "publishedAt": "2025-10-03T09:33:34Z",
+        "cleaned_text": "nice ltd taps microsoft veteran jeff comstock president cx product technology nice ltd nasdaqnice one undervalued technology stocks buy according analysts september nice announced appointment jeff comstock president cx product amp chars",
+        "sentiment_polarity": 0.44999999999999996,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Namrata Sen",
+        "title": "When Bill Gates Questioned Lyft CEO Risher's Move To Jeff Bezos' 'Tiny, Little Internet Bookstore'—'Stupidest Decision' Ever",
+        "description": "David Risher, the current CEO of Lyft Inc. (NASDAQ:LYFT), recently shared a bold career move he made in 1996 that earned him a scathing rebuke from Microsoft...",
+        "url": "https://finance.yahoo.com/news/bill-gates-questioned-lyft-ceo-023105112.html",
+        "publishedAt": "2025-10-03T02:31:05Z",
+        "cleaned_text": "bill gates questioned lyft ceo rishers move jeff bezos tiny little internet bookstorestupidest decision ever benzinga yahoo finance llc may earn commission revenue items links david risher current ceo lyft inc nasdaqlyft recently shared bold career move chars",
+        "sentiment_polarity": 0.029166666666666664,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Carmen Reinicke",
+        "title": "CoreWeave Is Winning Over Wall Street Amid Flurry of New Deals",
+        "description": "Nearly half of the analysts covering CoreWeave now have buy-equivalent ratings after at least three raised their recommendations in September.  It’s a stark ...",
+        "url": "https://finance.yahoo.com/news/coreweave-winning-over-wall-street-112503420.html",
+        "publishedAt": "2025-10-01T14:10:06Z",
+        "cleaned_text": "coreweave winning wall street amid flurry new deals coreweave initial public offering march bloomberg months skepticism wall street warming coreweave inc series new business deals eases concerns chars",
+        "sentiment_polarity": 0.15454545454545454,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "SiliconANGLE News",
+        "author": "Duncan Riley",
+        "title": "Microsoft expands Sentinel and Copilot to secure AI-driven enterprises",
+        "description": "Microsoft Corp. today unveiled a set of security innovations designed to help enterprises defend in an era where artificial intelligence is both a tool and a target. Leading the list of announcements is a major expansion of Microsoft Sentinel, its cloud-nativ…",
+        "url": "https://siliconangle.com/2025/09/30/microsoft-expands-sentinel-copilot-secure-ai-driven-enterprises/",
+        "publishedAt": "2025-09-30T13:00:32Z",
+        "cleaned_text": "microsoft expands sentinel copilot secure aidriven enterprises microsoft corp today unveiled set security innovations designed help enterprises defend era artificial intelligence tool target leading list announcement chars",
+        "sentiment_polarity": -0.09999999999999998,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Vishaal Sanjay",
+        "title": "Jensen Huang Fires Back At Wall Street 'Flatlining' Nvidia Forecasts, Says AI Demand Will Crush Long-Term Expectations",
+        "description": "Chipmaker Nvidia Corp.’s (NASDAQ: NVDA) CEO Jensen Huang pushed back against Wall Street's long-term outlook for the company, saying analysts are...",
+        "url": "https://finance.yahoo.com/news/jensen-huang-fires-back-wall-233144150.html",
+        "publishedAt": "2025-09-29T23:31:44Z",
+        "cleaned_text": "jensen huang fires back wall street flatlining nvidia forecasts says ai demand crush longterm expectations benzinga yahoo finance llc may earn commission revenue items links chipmaker nvidia corps nasdaq nvda ceo jensen huang pushed back wall streets longte chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "James Berman, Contributor, \n James Berman, Contributor\n https://www.forbes.com/sites/jamesberman/",
+        "title": "No, All The Jobs Aren’t Going To Disappear",
+        "description": "Consider the last time a technological innovation reduced the net long-term number of jobs: when was it?\n\nThe answer? Never.",
+        "url": "https://www.forbes.com/sites/jamesberman/2025/10/03/no-all-the-jobs-arent-going-to-disappear/",
+        "publishedAt": "2025-10-03T14:28:31Z",
+        "cleaned_text": "jobs arent going disappear lao tzu said know speak speak know never true wall street pundits make types useless predictions theyll right occasionallyi chars",
+        "sentiment_polarity": -0.12976190476190477,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "SiliconANGLE News",
+        "author": "Mike Wheatley",
+        "title": "Microsoft wants everyone to start ‘vibe working’ with AI agents in Excel and Word",
+        "description": "Microsoft Corp. envisions a future where everyone starts “vibe working” with the launch of its new Agent Mode in Office Apps and Agent Mode in Copilot Chat offering new ways to automate business and personal work. The company said the new against will “do wor…",
+        "url": "https://siliconangle.com/2025/09/29/microsoft-wants-everyone-start-vibe-working-ai-agents-excel-word/",
+        "publishedAt": "2025-09-29T23:36:19Z",
+        "cleaned_text": "microsoft wants everyone start vibe working ai agents excel word microsoft corp envisions future everyone starts vibe working launch new agent mode office apps agent mode copilot chat offering new ways automate business pe chars",
+        "sentiment_polarity": 0.11818181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Barchart.com",
+        "author": "Mark R. Hake, CFA",
+        "title": "Analysts Keep Raising Price Targets for Microsoft Stock - MSFT is Still Cheap",
+        "description": "Analysts are continuing to raise Microsoft's price targets ahead of earnings results. As a result, MSFT stock is moving up. Shorting out-of-the-money puts...",
+        "url": "https://www.barchart.com/story/news/35220589/analysts-keep-raising-price-targets-for-microsoft-stock-msft-is-still-cheap",
+        "publishedAt": "2025-10-03T16:20:45Z",
+        "cleaned_text": "analysts keep raising price targets microsoft stock msft still cheap analysts continuing raise stock price targets microsoft corp msft ahead earnings results result msft stock moving shorting outofthemoney puts buying chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Maggie Eastland",
+        "title": "Trump’s $100,000 H-1B Fee Draws Rare Rebuke From US Business",
+        "description": "In a letter sent Friday to Trump, roughly a dozen industry organizations representing chipmakers, software companies and retailers said the new fee threatens...",
+        "url": "https://finance.yahoo.com/news/trump-100-000-h-1b-205302951.html",
+        "publishedAt": "2025-10-03T23:32:58Z",
+        "cleaned_text": "trumps hb fee draws rare rebuke us business bloomberg coalition business groups warned president donald trump newly announced fee hb visa applications risks harming us economy urged administration chars",
+        "sentiment_polarity": 0.21818181818181817,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Brody Ford and Dina Bass",
+        "title": "CoreWeave Inks $14 Billion Meta Deal, Highlighting AI Demand",
+        "description": "“They loved our infrastructure in earlier contracts and came back for more,” Chief Executive Officer Michael Intrator said in an interview.  As part of the...",
+        "url": "https://finance.yahoo.com/news/coreweave-inks-14-billion-meta-123439081.html",
+        "publishedAt": "2025-09-30T12:34:39Z",
+        "cleaned_text": "coreweave inks billion meta deal highlighting ai demand bloomberg coreweave inc crwv signed deal supply meta platforms inc meta much billion worth computing power underscoring massive costs developing runni chars",
+        "sentiment_polarity": 0.16666666666666666,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "SiliconANGLE News",
+        "author": "Mike Wheatley",
+        "title": "Satya Nadella reshuffles Microsoft’s executive team so he has more time to focus on AI",
+        "description": "Microsoft Corp. Chief Executive Satya Nadella is delegating some of his more mundane responsibilities to one of his top lieutenants so he has more time personally to focus on emerging technologies like artificial intelligence. In a memo to employees today, Na…",
+        "url": "https://siliconangle.com/2025/10/01/satya-nadella-reshuffles-microsofts-executive-team-time-focus-ai/",
+        "publishedAt": "2025-10-01T23:36:28Z",
+        "cleaned_text": "satya nadella reshuffles microsofts executive team time focus ai microsoft corp chief executive satya nadella delegating mundane responsibilities one top lieutenants time personally focus emerging technologies su chars",
+        "sentiment_polarity": 0.11111111111111112,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Jeran Wittenstein and Ryan Vlastelica",
+        "title": "AI-Fixated Traders Pile Into Teradyne, Other Obscure Chip Stocks",
+        "description": "Teradyne Inc., a provider of tools used for testing chips during the manufacturing process, has nearly doubled from an April low and is up more than 50...",
+        "url": "https://finance.yahoo.com/news/ai-fixated-traders-pile-teradyne-105339454.html",
+        "publishedAt": "2025-09-30T15:09:25Z",
+        "cleaned_text": "aifixated traders pile teradyne obscure chip stocks tech companies continuing boost ai spending valuation many chipmakers increasingly expensive bloomberg chip stocks become favorite way bet artificial intellige chars",
+        "sentiment_polarity": -0.024999999999999994,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Charlotte Yang and Luz Ding",
+        "title": "FOMO Builds as Alibaba Extends $250 Billion AI-Fueled Comeback",
+        "description": "With lingering caution over the Chinese economy and cutthroat market competition, short bets on Alibaba spiked last month.  “We expect this underweight...",
+        "url": "https://finance.yahoo.com/news/fomo-builds-alibaba-extends-250-023620517.html",
+        "publishedAt": "2025-10-03T02:36:20Z",
+        "cleaned_text": "fomo builds alibaba extends billion aifueled comeback bloomberg fund managers see potential alibaba group holding ltd extend billion stock rally year thats made chinas hottest artificial intelligence trade uslisted chars",
+        "sentiment_polarity": -0.3,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Bloomberg",
+        "author": "Bloomberg",
+        "title": "Microsoft raises Xbox game pass top subscription to $30",
+        "description": "Prices for the service’s other two tiers, renamed Essential and Premium, will remain the same while they receive upgrades",
+        "url": "https://www.bloomberg.com/news/articles/2025-10-01/microsoft-raises-xbox-game-pass-top-subscription-50-to-30",
+        "publishedAt": "2025-10-01T15:13:02Z",
+        "cleaned_text": "microsoft raises xbox game pass top subscription microsoft corp upgrading xbox game pass subscription service expanded catalog perks raising price toptier plan per cent continue evolve xbox g chars",
+        "sentiment_polarity": -0.10000000000000002,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "breakingthenews.net",
+        "title": "Microsoft raises Xbox Game Pass Ultimate price",
+        "description": "Microsoft Corp. announced on Wednesday that it raised the Xbox Game Pass Ultimate subscription price by 50%, to $29.99 a month.Starting Wednesday, Ultimate plan subscribers will have access to 45 new ...",
+        "url": "https://biztoc.com/x/8c8e2d72859e706f",
+        "publishedAt": "2025-10-01T16:19:34Z",
+        "cleaned_text": "microsoft raises xbox game pass ultimate price microsoft corp announced wednesday raised xbox game pass ultimate subscription price monthstarting wednesday ultimate plan subscribers access new chars",
+        "sentiment_polarity": -0.11060606060606061,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Nakedcapitalism.com",
+        "author": "Yves Smith",
+        "title": "The AI Bubble and the U.S. Economy: How Long Do “Hallucinations” Last?",
+        "description": "Why the AI, as in Artificial Information, bubble looks primed to pop soon despite it being a top bipartisan project in the US.",
+        "url": "https://www.nakedcapitalism.com/2025/10/the-ai-bubble-and-the-u-s-economy-how-long-do-hallucinations-last.html",
+        "publishedAt": "2025-10-03T07:19:50Z",
+        "cleaned_text": "ai bubble us economy long hallucinations last naked capitalism fundraising week donors already invested efforts combat corruption predatory conduct particularly financial realm please join us particip chars",
+        "sentiment_polarity": -0.0125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": true
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Wealthmanagement.com",
+        "author": "Ryan Vlastelica",
+        "title": "Magnificent 7 Is Passe. This Group of AI Stocks Can Replace It",
+        "description": "“It is hard to see the current Mag Seven as the best representation of AI,” says one portfolio manager.",
+        "url": "https://www.wealthmanagement.com/equities/magnificent-7-is-passe-this-group-of-ai-stocks-can-replace-it",
+        "publishedAt": "2025-09-29T18:58:52Z",
+        "cleaned_text": "magnificent passe group ai stocks replace find original article wealthmanagement subscribe free daily wealthmanagement newsletters bloomberg wall streets powerful collection stocks magnificent seven chars",
+        "sentiment_polarity": 0.5125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Fortune",
+        "author": "Shirin Ghaffary, Bloomberg",
+        "title": "OpenAI valuation reaches $500 billion, topping Musk’s SpaceX",
+        "description": "OpenAI has completed a deal to help employees sell shares in the company at a $500 billion valuation.",
+        "url": "https://fortune.com/2025/10/02/openai-valuation-reaches-500-billion-topping-musks-spacex/",
+        "publishedAt": "2025-10-02T18:37:55Z",
+        "cleaned_text": "openai valuation reaches billion topping musks spacex openai completed deal help employees sell shares company billion valuation propelling chatgpt owner past elon musks spacex become worlds largest startupcurrent chars",
+        "sentiment_polarity": -0.25,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Financial Post",
+        "author": "Bloomberg News",
+        "title": "Microsoft Expands Clean-Power Deals With Japan’s Shizen Energy",
+        "description": "Microsoft Corp. has signed a new batch of renewable energy deals with Japan-based Shizen Energy Inc., the latest effort by a global technology company to secure clean electricity.",
+        "url": "https://financialpost.com/pmn/business-pmn/microsoft-expands-clean-power-deals-with-japans-shizen-energy",
+        "publishedAt": "2025-10-02T20:22:33Z",
+        "cleaned_text": "microsoft expands cleanpower deals japans shizen energy bloomberg microsoft corp signed new batch renewable energy deals japanbased shizen energy inc latest effort global technology company secure clean electricity chars",
+        "sentiment_polarity": 0.28060606060606064,
+        "esg_themes_identified": {
+            "environmental": true,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "positive_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Lizette Chapman and Felice Maranz",
+        "title": "Palantir Rebuts Claims of Security Flaws After Stock Falls",
+        "description": "In a statement Friday, Palantir said that issues in the report, published by Reuters, had already been addressed.  The report centered on a September Army...",
+        "url": "https://finance.yahoo.com/news/palantir-rebuts-claims-security-flaws-175038234.html",
+        "publishedAt": "2025-10-03T17:50:38Z",
+        "cleaned_text": "palantir rebuts claims security flaws stock falls bloomberg palantir technologies incs stock fell friday following report battlefield communications system along defense tech firm anduril industries inc chars",
+        "sentiment_polarity": -0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Adrian Bridgwater, Senior Contributor, \n Adrian Bridgwater, Senior Contributor\n https://www.forbes.com/sites/adrianbridgwater/",
+        "title": "Should AI Agents Carry Identity Cards?",
+        "description": "IT vendors in the identity access managemnet (IAM) space have always been keen to underline the fact that machines (like dogs) are people too.",
+        "url": "https://www.forbes.com/sites/adrianbridgwater/2025/10/01/should-ai-agents-carry-identity-cards/",
+        "publishedAt": "2025-10-01T14:05:50Z",
+        "cleaned_text": "ai agents carry identity cards closeup man holding id card technology innovation concept digital id card getty identity everywhere united kingdom follows countries like estonia india australia chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Matthew Griffin",
+        "title": "Caterpillar Emerges as Unlikely AI Winner on Turbine Demand",
+        "description": "The iconic American company, known for its yellow excavators and bulldozers, closed September at an all-time high as investors bet AI’s nearly insatiable...",
+        "url": "https://finance.yahoo.com/news/caterpillar-emerges-unlikely-ai-winner-110000713.html",
+        "publishedAt": "2025-10-02T11:00:00Z",
+        "cleaned_text": "caterpillar emerges unlikely ai winner turbine demand solar turbines industrial gas turbine bloomberg hunt winners artificial intelligence gold rush landed unlikely target oldline industrial equipment maker caterpilla chars",
+        "sentiment_polarity": -0.5333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Ndtvprofit.com",
+        "author": "Bloomberg News",
+        "title": "Microsoft Promotes Sales Chief Althoff To Help Free Up Nadella",
+        "description": "Microsoft Corp. is giving its longtime sales chief oversight of marketing and operations in a reorganization designed to free up Chief Executive Officer Satya Nadella and his engineering leaders to devote more time to technical work.",
+        "url": "https://www.ndtvprofit.com/business/microsoft-promotes-sales-chief-althoff-to-help-free-up-nadella",
+        "publishedAt": "2025-10-01T16:33:20Z",
+        "cleaned_text": "microsoft promotes sales chief althoff help free nadella microsoft corp giving longtime sales chief oversight marketing operations reorganization designed free chief executive officer satya nadella engineering leaders chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "benzinga.com",
+        "title": "Nebius Stock Is Rising Thursday: What's Going On?",
+        "description": "Nebius Group N.V. (NASDAQ:NBIS) shares are trading higher Thursday following reports indicating that Microsoft Corp (NASDAQ:MSFT) will get access to over 100,000 NVIDIA Corp (NASDAQ:NVDA) GB300 chips as part of its deal with the company.\nWhat To Know: Nebius …",
+        "url": "https://biztoc.com/x/8db331fdee36a306",
+        "publishedAt": "2025-10-02T15:32:13Z",
+        "cleaned_text": "nebius stock rising thursday whats going nebius group nv nasdaqnbis shares trading higher thursday following reports indicating microsoft corp nasdaqmsft get access nvidia corp nasdaqnvda gb chips chars",
+        "sentiment_polarity": 0.125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "benzinga.com",
+        "title": "Nvidia, Meta Thriving On 'Middle-Class Rip-Off' As Power Costs Spiral 267% Amid AI Boom: Larry McDonald",
+        "description": "Tech giants like NVIDIA Corp. (NASDAQ:NVDA), Microsoft Corp. (NASDAQ:MSFT) and Meta Platforms, Inc. (NASDAQ:META) are thriving amid what market strategist Larry McDonald calls a \"middle-class rip-off,\" as electricity costs tied to AI data centers soar.\nNVDA s…",
+        "url": "https://biztoc.com/x/fb4651238a8af526",
+        "publishedAt": "2025-10-01T00:52:42Z",
+        "cleaned_text": "nvidia meta thriving middleclass ripoff power costs spiral amid ai boom larry mcdonald tech giants like nvidia corp nasdaqnvda microsoft corp nasdaqmsft meta platforms inc nasdaqmeta thriving amid market strategist larry mcdonald calls middleclass ripoff chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "finance.yahoo.com",
+        "title": "Amazon’s Stock Appeal Hit by Intensifying Cloud Competition",
+        "description": "Amazon.com Inc.’s cloud-computing business has helped propel its shares for almost two decades, but increasing pressure from rivals like Microsoft Corp. and Oracle Corp. is sapping some of the stock’s appeal.\nMost Read from Bloomberg\nThe proliferation of arti…",
+        "url": "https://biztoc.com/x/fc7a49cf172b27d3",
+        "publishedAt": "2025-10-02T14:15:24Z",
+        "cleaned_text": "amazons stock appeal hit intensifying cloud competition amazoncom incs cloudcomputing business helped propel shares almost two decades increasing pressure rivals like microsoft corp oracle corp sapping stocks chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Digiday",
+        "author": "Jessica Davies",
+        "title": "Media Briefing: From standards to marketplaces: the AI ‘land grab’ is on",
+        "description": "The AI space is growing crowded, with companies vying to set AI standards and build marketplaces to help publishers monetize content.",
+        "url": "http://digiday.com/media/media-briefing-from-standards-to-marketplaces-the-ai-land-grab-is-on/",
+        "publishedAt": "2025-10-02T04:01:00Z",
+        "cleaned_text": "media briefing standards marketplaces ai land grab media briefing covers latest media trends digiday members distributed email every thursday et series weeks media briefing looks chars",
+        "sentiment_polarity": 0.5,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Livemint",
+        "author": "list.metadata.agency",
+        "title": "Former Microsoft Towers in Seattle Suburb Risk Equity Wipeout",
+        "description": "Australian Retirement Trust, the nation’s no. 2 pension fund, is defaulting on a loan that funded the purchase of a US office complex once occupied by Microsoft Corp., underscoring the continued fallout for global investors as companies revise their office sp…",
+        "url": "https://www.livemint.com/companies/company-results/former-microsoft-towers-in-seattle-suburb-risk-equity-wipeout-11759164220827.html",
+        "publishedAt": "2025-09-29T16:43:40Z",
+        "cleaned_text": "former microsoft towers seattle suburb risk equity wipeout australian retirement trust nations pension fund defaulting loan funded purchase us office complex occupied microsoft corp underscoring continued fallo chars",
+        "sentiment_polarity": -0.09999999999999999,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Livemint",
+        "author": "list.metadata.agency",
+        "title": "Xbox’s Hike on Game Pass Shows Cost of Lost ‘Call of Duty’ Sales",
+        "description": "Microsoft Corp.’s Xbox division surprised many video game enthusiasts this week when the company announced a 50% price hike, to $30 a month, for the highest level tier in its Game Pass subscription service.",
+        "url": "https://www.livemint.com/companies/company-results/xboxs-hike-on-game-pass-shows-cost-of-lost-call-of-duty-sales-11759529102667.html",
+        "publishedAt": "2025-10-03T22:05:02Z",
+        "cleaned_text": "xboxs hike game pass shows cost lost call duty sales bloomberg microsoft corps xbox division surprised many video game enthusiasts week company announced price hike month highest level tier game pass chars",
+        "sentiment_polarity": -0.12000000000000002,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "TheStreet",
+        "author": "Charley Blaine",
+        "title": "Watch out: Soaring stocks could tip markets over",
+        "description": "The major averages are sitting just below all-time highs as September closes.",
+        "url": "https://www.thestreet.com/investing/stocks/watch-out-soaring-stocks-could-tip-markets-over",
+        "publishedAt": "2025-09-28T15:17:54Z",
+        "cleaned_text": "watch soaring stocks could tip markets yes two trading days go september anything happen enough wipe monthly gains major indexes means points standard amp poo chars",
+        "sentiment_polarity": 0.020833333333333332,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "finance.yahoo.com",
+        "title": "Microsoft Bets $33 Billion on Neoclouds like Nebius to Ease AI Crunch",
+        "description": "Microsoft Corp.’s deal with neocloud company Nebius Group NV will provide computing power to internal teams creating large language models and a consumer AI assistant, according to people familiar with the situation.\nThe arrangement, which is worth as much as…",
+        "url": "https://biztoc.com/x/fa10e75b3c1a4480",
+        "publishedAt": "2025-10-02T14:59:27Z",
+        "cleaned_text": "microsoft bets billion neoclouds like nebius ease ai crunch microsoft corps deal neocloud company nebius group nv provide computing power internal teams creating large language models consumer ai assistant according people familiar wit chars",
+        "sentiment_polarity": 0.19642857142857142,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Insurance Journal",
+        "author": "Admin",
+        "title": "FEMA, Customs and Border Protection Staff Data Stolen in Breach",
+        "description": "A hacker gained access to the Federal Emergency Management Agency’s computer networks for several months earlier this year and stole information about FEMA and US Customs and Border Protection employees, according to an overview of the incident. The Departmen…",
+        "url": "https://www.insurancejournal.com/news/national/2025/10/01/841146.htm",
+        "publishedAt": "2025-10-01T05:01:30Z",
+        "cleaned_text": "fema customs border protection staff data stolen breach hacker gained access federal emergency management agencys computer networks several months earlier year stole information fema us customs border protection employ chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "SiliconANGLE News",
+        "author": "Maria Deutscher",
+        "title": "IBM releases Granite 4 series of Mamba-Transformer language models",
+        "description": "IBM Corp. on Thursday open-sourced Granite 4, a language model series that combines elements of two different neural network architectures. The algorithm family includes four models on launch. They range in size from 3 billion to 32 billion parameters. IBM cl…",
+        "url": "https://siliconangle.com/2025/10/03/ibm-releases-granite-4-series-mamba-transformer-language-models/",
+        "publishedAt": "2025-10-03T21:54:09Z",
+        "cleaned_text": "ibm releases granite series mambatransformer language models ibm corp thursday opensourced granite language model series combines elements two different neural network architectures algorithm family includes four models launch chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Chris Dolmetsch and Zoe Tillman",
+        "title": "Trump’s $100,000 H-1B Visa Fee Challenged by Nurse Group, Unions",
+        "description": "Trump signed a proclamation last month requiring the $100,000 payment for any new for H-1B visa application, claiming the program “has been deliberately...",
+        "url": "https://finance.yahoo.com/news/trump-100-000-h-1b-194847759.html",
+        "publishedAt": "2025-10-03T19:48:47Z",
+        "cleaned_text": "trumps hb visa fee challenged nurse group unions students attend nursing class vocational training infrastructure leasing amp financial services institute skills new delhi bloomberg global nursestaffing agency chars",
+        "sentiment_polarity": 0.10909090909090909,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "benzinga.com",
+        "title": "When Bill Gates Questioned Lyft CEO Risher's Move To Jeff Bezos' 'Tiny, Little Internet Bookstore'—'Stupidest Decision' Ever",
+        "description": "David Risher, the current CEO of Lyft Inc. (NASDAQ:LYFT), recently shared a bold career move he made in 1996 that earned him a scathing rebuke from Microsoft Corp. (NASDAQ:MSFT) co-founder Bill Gates.\nGates Questions Risher’s Unconventional Move To Amazon\nIn …",
+        "url": "https://biztoc.com/x/60a1d7154e7b72e2",
+        "publishedAt": "2025-10-02T09:56:48Z",
+        "cleaned_text": "bill gates questioned lyft ceo rishers move jeff bezos tiny little internet bookstorestupidest decision ever david risher current ceo lyft inc nasdaqlyft recently shared bold career move made earned scathing rebuke microsoft corp nasdaqmsft cofounder bill gates chars",
+        "sentiment_polarity": -0.07569444444444444,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "siliconvalley.com",
+        "title": "Amazon is overhauling its devices to take on Apple in the AI era",
+        "description": "By Mark Gurman, Bloomberg News\nWhen Amazon.com Inc. recruited longtime Microsoft Corp. product chief Panos Panay in 2023 to run its devices division, his new colleagues thought the e-commerce giant was preparing to take its consumer gadget line upscale.\nPanay…",
+        "url": "https://biztoc.com/x/01a695ddc2f8ec0a",
+        "publishedAt": "2025-10-01T16:08:43Z",
+        "cleaned_text": "amazon overhauling devices take apple ai era mark gurman bloomberg newswhen amazoncom inc recruited longtime microsoft corp product chief panos panay run devices division new colleagues thought ecommerce giant wa chars",
+        "sentiment_polarity": 0.06818181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "benzinga.com",
+        "title": "Microsoft's New Commercial Business CEO Says Nadella Can Now Return To 'Founder Mode'",
+        "description": "Judson Althoff, the new Microsoft Corp. (NASDAQ:MSFT) commercial business chief, reflected on his new role, as CEO Satya Nadella is reallocating some of his responsibilities.\nAlthoff To Focus On Products, Nadella On AI\nIn an interview with CNBC on Thursday, A…",
+        "url": "https://biztoc.com/x/d1c2d47e57c9a7ad",
+        "publishedAt": "2025-10-03T11:32:03Z",
+        "cleaned_text": "microsofts new commercial business ceo says nadella return founder mode judson althoff new microsoft corp nasdaqmsft commercial business chief reflected new role ceo satya nadella reallocating responsibilitiesalthoff focus produ chars",
+        "sentiment_polarity": 0.08181818181818182,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Bloomberg",
+        "author": "Bloomberg",
+        "title": "Trump’s $100,000 H-1B fee draws rare rebuke from US business",
+        "description": "In a letter sent Friday to Trump, roughly a dozen industry organizations representing chipmakers, software companies and retailers said the new fee threatens to crimp a crucial talent pipeline of foreign skilled workers and leave critical jobs unfilled",
+        "url": "https://www.bloomberg.com/news/articles/2025-10-03/trump-s-100-000-h-1b-fee-draws-rare-rebuke-from-business-groups",
+        "publishedAt": "2025-10-04T04:40:00Z",
+        "cleaned_text": "trumps hb fee draws rare rebuke us business coalition business groups warned president donald trump newly announced fee hb visa applications risks harming us economy urged administration avoid changes chars",
+        "sentiment_polarity": 0.21818181818181817,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Thefly.com",
+        "author": null,
+        "title": "Microsoft preparing to roll out free Xbox Cloud Gaming with ads, Verge says",
+        "description": "See the rest of the story here.\n\nthefly.com provides the latest financial news as it breaks. Known as a leader in market intelligence, The Fly's real-time, streaming news feed keeps individual investors, professional money managers, active traders, and corpor…",
+        "url": "https://thefly.com/permalinks/entry.php/id4207527/MSFT-Microsoft-preparing-to-roll-out-free-Xbox-Cloud-Gaming-with-ads-Verge-says",
+        "publishedAt": "2025-10-03T15:30:52Z",
+        "cleaned_text": "microsoft preparing roll free xbox cloud gaming ads verge says earnings calls analyst events roadshows today cai inc firm sponsored meetings today national beverage corp firm sponsored meetings chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "SiliconANGLE News",
+        "author": "Maria Deutscher",
+        "title": "AI translation startup DeepL reportedly weighing $5B IPO",
+        "description": "DeepL SE, a German developer of artificial intelligence translation software, is reportedly considering to go public on a U.S. stock exchange. The company received a $2 valuation following a $300 million funding round last March. Citing sources familiar with …",
+        "url": "https://siliconangle.com/2025/10/02/ai-translation-startup-deepl-reportedly-weighing-5b-ipo/",
+        "publishedAt": "2025-10-02T23:36:44Z",
+        "cleaned_text": "ai translation startup deepl reportedly weighing b ipo deepl se german developer artificial intelligence translation software reportedly considering go public us stock exchange company received valuation following mi chars",
+        "sentiment_polarity": -0.15,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Williams Financial LLC Takes $352,000 Position in Microsoft Corporation $MSFT",
+        "description": "Williams Financial LLC bought a new stake in Microsoft Corporation (NASDAQ:MSFT – Free Report) in the 2nd quarter, according to the company in its most recent 13F filing with the Securities and Exchange Commission. The institutional investor bought 708 shares…",
+        "url": "https://www.etfdailynews.com/2025/09/30/williams-financial-llc-takes-352000-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-09-30T08:37:05Z",
+        "cleaned_text": "williams financial llc takes position microsoft corporation msft williams financial llc bought new stake microsoft corporation nasdaqmsft free report nd quarter according company recent f filing securities excha chars",
+        "sentiment_polarity": 0.10727272727272727,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft (NASDAQ:MSFT) Stock Price Expected to Rise, Arete Analyst Says",
+        "description": "Microsoft (NASDAQ:MSFT – Get Free Report) had its price objective raised by Arete from $700.00 to $710.00 in a research note issued to investors on Wednesday,MarketScreener reports. The firm presently has a “buy” rating on the software giant’s stock. Arete’s …",
+        "url": "https://www.etfdailynews.com/2025/10/03/microsoft-nasdaqmsft-stock-price-expected-to-rise-arete-analyst-says/",
+        "publishedAt": "2025-10-03T06:19:08Z",
+        "cleaned_text": "microsoft nasdaqmsft stock price expected rise arete analyst says microsoft nasdaqmsft get free report price objective raised arete research note issued investors wednesdaymarketscreener reports firm presentl chars",
+        "sentiment_polarity": 0.02500000000000001,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Livemint",
+        "author": "Livemint",
+        "title": "Who is Judson Althoff? Satya Nadella appoints new CEO to run Microsoft’s commercial business",
+        "description": "Althoff will lead what Microsoft CEO Nadella called a new organization, which will combine sales, marketing and operations.",
+        "url": "https://www.livemint.com/companies/who-is-judson-althoff-satya-nadella-appoints-new-ceo-to-run-microsoft-s-commercial-business-11759337301417.html",
+        "publishedAt": "2025-10-01T16:56:01Z",
+        "cleaned_text": "judson althoff satya nadella appoints new ceo run microsofts commercial business microsoft wednesday appointed chief commerical officer cco judson althoff ceo commercial business freeing tech giants chief satya nadella focus technical chars",
+        "sentiment_polarity": 0.03409090909090909,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Shares Sold by BDF Gestion",
+        "description": "BDF Gestion cut its holdings in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 15.5% in the 2nd quarter, HoldingsChannel.com reports. The institutional investor owned 183,166 shares of the software giant’s stock after selling 33,723 shares dur…",
+        "url": "https://www.etfdailynews.com/2025/09/30/microsoft-corporation-msft-shares-sold-by-bdf-gestion/",
+        "publishedAt": "2025-09-30T07:08:50Z",
+        "cleaned_text": "microsoft corporation msft shares sold bdf gestion bdf gestion cut holdings shares microsoft corporation nasdaqmsft free report nd quarter holdingschannelcom reports institutional investor owned shares chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Holdings Raised by Luts & Greenleigh Group Inc.",
+        "description": "Luts & Greenleigh Group Inc. boosted its position in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.2% during the second quarter, HoldingsChannel.com reports. The institutional investor owned 10,902 shares of the software giant’s stock after acquiring…",
+        "url": "https://www.etfdailynews.com/2025/09/29/microsoft-corporation-msft-holdings-raised-by-luts-greenleigh-group-inc/",
+        "publishedAt": "2025-09-29T07:10:49Z",
+        "cleaned_text": "microsoft corporation msft holdings raised luts greenleigh group inc luts amp greenleigh group inc boosted position microsoft corporation nasdaqmsft free report second quarter holdingschannelcom reports institutional investor chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Westfuller Advisors LLC Boosts Stake in Microsoft Corporation $MSFT",
+        "description": "Westfuller Advisors LLC lifted its holdings in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 13.1% during the second quarter, according to the company in its most recent Form 13F filing with the Securities and Exchange Commission (SEC). The institution…",
+        "url": "https://www.etfdailynews.com/2025/10/01/westfuller-advisors-llc-boosts-stake-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-01T09:08:56Z",
+        "cleaned_text": "westfuller advisors llc boosts stake microsoft corporation msft westfuller advisors llc lifted holdings microsoft corporation nasdaqmsft free report second quarter according company recent form f filing chars",
+        "sentiment_polarity": 0.13333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Shares Sold by Profit Investment Management LLC",
+        "description": "Profit Investment Management LLC lessened its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 2.8% during the 2nd quarter, Holdings Channel reports. The institutional investor owned 3,898 shares of the software giant’s stock after s…",
+        "url": "https://www.etfdailynews.com/2025/10/01/microsoft-corporation-msft-shares-sold-by-profit-investment-management-llc/",
+        "publishedAt": "2025-10-01T08:36:50Z",
+        "cleaned_text": "microsoft corporation msft shares sold profit investment management llc profit investment management llc lessened position shares microsoft corporation nasdaqmsft free report nd quarter holdings channel reports institutional inves chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT is LaFleur & Godfrey LLC’s 2nd Largest Position",
+        "description": "LaFleur & Godfrey LLC decreased its position in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.4% during the 2nd quarter, Holdings Channel reports. The firm owned 87,740 shares of the software giant’s stock after selling 1,228 shares during the period…",
+        "url": "https://www.etfdailynews.com/2025/10/03/microsoft-corporation-msft-is-lafleur-godfrey-llcs-2nd-largest-position/",
+        "publishedAt": "2025-10-03T08:42:59Z",
+        "cleaned_text": "microsoft corporation msft lafleur godfrey llcs nd largest position lafleur amp godfrey llc decreased position microsoft corporation nasdaqmsft free report nd quarter holdings channel reports firm owned shares sof chars",
+        "sentiment_polarity": -0.06666666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Position Trimmed by Trinity Wealth Management LLC",
+        "description": "Trinity Wealth Management LLC decreased its holdings in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 0.9% in the 2nd quarter, Holdings Channel reports. The firm owned 3,100 shares of the software giant’s stock after selling 28 shares during …",
+        "url": "https://www.etfdailynews.com/2025/10/01/microsoft-corporation-msft-position-trimmed-by-trinity-wealth-management-llc/",
+        "publishedAt": "2025-10-01T08:36:50Z",
+        "cleaned_text": "microsoft corporation msft position trimmed trinity wealth management llc trinity wealth management llc decreased holdings shares microsoft corporation nasdaqmsft free report nd quarter holdings channel reports firm owned shares chars",
+        "sentiment_polarity": -0.06666666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Abound Wealth Management Boosts Stock Position in Microsoft Corporation $MSFT",
+        "description": "Abound Wealth Management raised its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 6.9% in the 2nd quarter, HoldingsChannel.com reports. The institutional investor owned 6,022 shares of the software giant’s stock after buying an ad…",
+        "url": "https://www.etfdailynews.com/2025/10/02/abound-wealth-management-boosts-stock-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-02T08:04:48Z",
+        "cleaned_text": "abound wealth management boosts stock position microsoft corporation msft abound wealth management raised position shares microsoft corporation nasdaqmsft free report nd quarter holdingschannelcom reports institutional investor owned chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Shares Sold by E&G Advisors LP",
+        "description": "E&G Advisors LP decreased its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 4.1% in the 2nd quarter, HoldingsChannel.com reports. The fund owned 11,743 shares of the software giant’s stock after selling 503 shares during the quart…",
+        "url": "https://www.etfdailynews.com/2025/10/04/microsoft-corporation-msft-shares-sold-by-eg-advisors-lp/",
+        "publishedAt": "2025-10-04T08:49:13Z",
+        "cleaned_text": "microsoft corporation msft shares sold eg advisors lp eampg advisors lp decreased position shares microsoft corporation nasdaqmsft free report nd quarter holdingschannelcom reports fund owned shares chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Financial Post",
+        "author": "Bloomberg News",
+        "title": "Amazon’s stock appeal hit by intensifying cloud competition",
+        "description": "Increasing pressure from rivals such as Microsoft is sapping some of the stock’s appeal. Here's where the biggest players stand. Read on",
+        "url": "https://financialpost.com/news/amazons-stock-appeal-hit-by-intensifying-cloud-competition",
+        "publishedAt": "2025-10-02T16:39:38Z",
+        "cleaned_text": "amazons stock appeal hit intensifying cloud competition amazoncom incscloudcomputing business helped propel shares almost two decades increasing pressure rivals microsoft corp oracle corp sapping stock chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Bond & Devick Financial Network Inc. Has $7.39 Million Position in Microsoft Corporation $MSFT",
+        "description": "Bond & Devick Financial Network Inc. raised its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 18.1% in the second quarter, HoldingsChannel reports. The institutional investor owned 14,863 shares of the software giant’s stock after pu…",
+        "url": "https://www.etfdailynews.com/2025/10/01/bond-devick-financial-network-inc-has-7-39-million-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-01T08:36:51Z",
+        "cleaned_text": "bond devick financial network inc million position microsoft corporation msft bond amp devick financial network inc raised stake shares microsoft corporation nasdaqmsft free report second quarter holdingschannel reports institutional inv chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Lighthouse Wealth Management Inc. Purchases 91 Shares of Microsoft Corporation $MSFT",
+        "description": "Lighthouse Wealth Management Inc. grew its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 4.1% during the second quarter, according to its most recent filing with the SEC. The firm owned 2,337 shares of the software giant’s stock a…",
+        "url": "https://www.etfdailynews.com/2025/10/02/lighthouse-wealth-management-inc-purchases-91-shares-of-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-02T08:49:02Z",
+        "cleaned_text": "lighthouse wealth management inc purchases shares microsoft corporation msft lighthouse wealth management inc grew position shares microsoft corporation nasdaqmsft free report second quarter according recent filing sec chars",
+        "sentiment_polarity": 0.07500000000000001,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "LongView Wealth Management Has $4.55 Million Stock Position in Microsoft Corporation $MSFT",
+        "description": "LongView Wealth Management reduced its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 7.8% during the 2nd quarter, HoldingsChannel.com reports. The institutional investor owned 9,152 shares of the software giant’s stock after selling …",
+        "url": "https://www.etfdailynews.com/2025/09/29/longview-wealth-management-has-4-55-million-stock-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-09-29T08:32:49Z",
+        "cleaned_text": "longview wealth management million stock position microsoft corporation msft longview wealth management reduced stake shares microsoft corporation nasdaqmsft free report nd quarter holdingschannelcom reports institutional investor chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "S.A. Mason LLC Has $7.93 Million Stock Position in Microsoft Corporation $MSFT",
+        "description": "S.A. Mason LLC lessened its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.9% in the 2nd quarter, according to its most recent 13F filing with the Securities and Exchange Commission (SEC). The firm owned 15,938 shares of the softwar…",
+        "url": "https://www.etfdailynews.com/2025/10/03/s-a-mason-llc-has-7-93-million-stock-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-03T07:22:55Z",
+        "cleaned_text": "sa mason llc million stock position microsoft corporation msft sa mason llc lessened stake shares microsoft corporation nasdaqmsft free report nd quarter according recent f filing securities exchange c chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Shares Acquired by Masso Torrence Wealth Management Inc.",
+        "description": "Masso Torrence Wealth Management Inc. boosted its position in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 7.4% in the second quarter, HoldingsChannel.com reports. The firm owned 13,997 shares of the software giant’s stock after purchasing an addition…",
+        "url": "https://www.etfdailynews.com/2025/10/03/microsoft-corporation-msft-shares-acquired-by-masso-torrence-wealth-management-inc/",
+        "publishedAt": "2025-10-03T07:22:52Z",
+        "cleaned_text": "microsoft corporation msft shares acquired masso torrence wealth management inc masso torrence wealth management inc boosted position microsoft corporation nasdaqmsft free report second quarter holdingschannelcom reports firm owned share chars",
+        "sentiment_polarity": 0.06666666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Conrad Siegel Investment Advisors Inc. Sells 43 Shares of Microsoft Corporation $MSFT",
+        "description": "Conrad Siegel Investment Advisors Inc. trimmed its stake in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.0% during the 2nd quarter, Holdings Channel reports. The firm owned 4,171 shares of the software giant’s stock after selling 43 shares during th…",
+        "url": "https://www.etfdailynews.com/2025/10/04/conrad-siegel-investment-advisors-inc-sells-43-shares-of-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-04T08:49:13Z",
+        "cleaned_text": "conrad siegel investment advisors inc sells shares microsoft corporation msft conrad siegel investment advisors inc trimmed stake microsoft corporation nasdaqmsft free report nd quarter holdings channel reports firm owned shares chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Shares Purchased by Kingstone Capital Partners Texas LLC",
+        "description": "Kingstone Capital Partners Texas LLC increased its holdings in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 564,387.1% during the 2nd quarter, according to the company in its most recent 13F filing with the Securities and Exchange Commission. The firm…",
+        "url": "https://www.etfdailynews.com/2025/09/29/microsoft-corporation-msft-shares-purchased-by-kingstone-capital-partners-texas-llc/",
+        "publishedAt": "2025-09-29T07:10:47Z",
+        "cleaned_text": "microsoft corporation msft shares purchased kingstone capital partners texas llc kingstone capital partners texas llc increased holdings microsoft corporation nasdaqmsft free report nd quarter according company recent f chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "GlobeNewswire",
+        "author": "Research and Markets",
+        "title": "AI in Clinical Trials Market Applications and Growth Strategies 2025-2029: Global Industry CAGR to Rise at 14.5%",
+        "description": "The AI in clinical trials market offers opportunities in reducing trial costs and complexity, leveraging big data analytics, and boosting innovation through strategic collaborations. Key trends include the rise of generative AI in drug discovery, hyper-automa…",
+        "url": "https://www.globenewswire.com/news-release/2025/09/30/3158485/28124/en/AI-in-Clinical-Trials-Market-Applications-and-Growth-Strategies-2025-2029-Global-Industry-CAGR-to-Rise-at-14-5.html",
+        "publishedAt": "2025-09-30T11:40:00Z",
+        "cleaned_text": "ai clinical trials market applications growth strategies global industry cagr rise dublin sept globe newswire ai clinical trials market added researchandmarketscoms offering ai clinical trials market expected experienc chars",
+        "sentiment_polarity": -0.05,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Windsor Capital Management LLC Sells 20 Shares of Microsoft Corporation $MSFT",
+        "description": "Windsor Capital Management LLC reduced its holdings in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 0.4% in the 2nd quarter, according to its most recent filing with the Securities & Exchange Commission. The institutional investor owned 4,66…",
+        "url": "https://www.etfdailynews.com/2025/09/30/windsor-capital-management-llc-sells-20-shares-of-microsoft-corporation-msft/",
+        "publishedAt": "2025-09-30T07:58:56Z",
+        "cleaned_text": "windsor capital management llc sells shares microsoft corporation msft windsor capital management llc reduced holdings shares microsoft corporation nasdaqmsft free report nd quarter according recent filing securities chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Border to Coast Pensions Partnership Ltd Has $410.25 Million Position in Microsoft Corporation $MSFT",
+        "description": "Border to Coast Pensions Partnership Ltd boosted its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.2% in the second quarter, according to the company in its most recent 13F filing with the Securities and Exchange Commission (SEC…",
+        "url": "https://www.etfdailynews.com/2025/10/02/border-to-coast-pensions-partnership-ltd-has-410-25-million-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-02T07:22:49Z",
+        "cleaned_text": "border coast pensions partnership ltd million position microsoft corporation msft border coast pensions partnership ltd boosted position shares microsoft corporation nasdaqmsft free report second quarter according company recent chars",
+        "sentiment_polarity": 0.13333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Nakedcapitalism.com",
+        "author": "Nat Wilson Turner",
+        "title": "Coffee Break: Delusion, Deception and Dipshittery: Hasbara on the 8th Front",
+        "description": "Israel and its billionaire ally Larry Ellison are engaged in a desperate mix of deception, delusion, & dipshittery to hold narrative control.",
+        "url": "https://www.nakedcapitalism.com/2025/09/delusion-deception-dipshittery-israel-trump-europe-narrative-control.html",
+        "publishedAt": "2025-09-29T18:00:12Z",
+        "cleaned_text": "coffee break delusion deception dipshittery hasbara th front western powers seem making competing desperate bids maintain narrative control hard parse difference deliberate deception delusion plain chars",
+        "sentiment_polarity": -0.2764880952380952,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Ndtvprofit.com",
+        "author": "Bloomberg News",
+        "title": "OpenAI Valuation Soars To $500 Billion, Topping Musk's SpaceX",
+        "description": "OpenAI has completed a deal to help employees sell shares in the company at a $500 billion valuation, propelling the ChatGPT owner past Elon Musk’s SpaceX to become the world’s largest startup.",
+        "url": "https://www.ndtvprofit.com/business/openai-valuation-soars-to-500-billion-topping-musks-spacex",
+        "publishedAt": "2025-10-02T06:49:28Z",
+        "cleaned_text": "openai valuation soars billion topping musks spacex openai completed deal help employees sell shares company billion valuation propelling chatgpt owner past elon musks spacex become worlds largest startup curren chars",
+        "sentiment_polarity": -0.25,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Ndtvprofit.com",
+        "author": "Pratiksha Thayil",
+        "title": "US Stock Markets Today: Nasdaq Edges Higher As AI Stocks Nvidia, Oracle Jump In Early Trade",
+        "description": "US Stock Markets Today: S&P 500 and Dow Jones Industrial Average rose on Monday while Nasdaq Composite were flat as AI-related stocks like Oracle and Nvidia rose on Monday. Minutes into the trade, the Dow Jones Industrial Average rose 80.64 points or 0.17%, S…",
+        "url": "https://www.ndtvprofit.com/markets/us-stock-markets-today-sp-500-dow-jones-extend-gains-as-ai-stocks-oracle-nvidia-recover",
+        "publishedAt": "2025-09-29T14:12:07Z",
+        "cleaned_text": "us stock markets today nasdaq edges higher ai stocks nvidia oracle jump early trade wall street opened higher monday stocks ai players like oracle nvidia jumping early trade minutes trade dow jones industrial average rose points chars",
+        "sentiment_polarity": 0.19166666666666665,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "AA Financial Advisors LLC Increases Position in Microsoft Corporation $MSFT",
+        "description": "AA Financial Advisors LLC grew its holdings in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 3.8% in the second quarter, Holdings Channel.com reports. The institutional investor owned 15,133 shares of the software giant’s stock after acquiring an addit…",
+        "url": "https://www.etfdailynews.com/2025/09/29/aa-financial-advisors-llc-increases-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-09-29T08:32:48Z",
+        "cleaned_text": "aa financial advisors llc increases position microsoft corporation msft aa financial advisors llc grew holdings microsoft corporation nasdaqmsft free report second quarter holdings channelcom reports institutional investor owned chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Westwind Capital Increases Position in Microsoft Corporation $MSFT",
+        "description": "Westwind Capital raised its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 0.6% during the 2nd quarter, according to its most recent filing with the Securities and Exchange Commission. The institutional investor owned 59,197 shares of…",
+        "url": "https://www.etfdailynews.com/2025/09/30/westwind-capital-increases-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-09-30T07:08:48Z",
+        "cleaned_text": "westwind capital increases position microsoft corporation msft westwind capital raised stake shares microsoft corporation nasdaqmsft free report nd quarter according recent filing securities exchange c chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Position Increased by MFA Wealth Advisors LLC",
+        "description": "MFA Wealth Advisors LLC increased its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 281.8% in the 2nd quarter, Holdings Channel.com reports. The fund owned 11,016 shares of the software giant’s stock after buying an additional 8,1…",
+        "url": "https://www.etfdailynews.com/2025/10/04/microsoft-corporation-msft-position-increased-by-mfa-wealth-advisors-llc/",
+        "publishedAt": "2025-10-04T08:49:11Z",
+        "cleaned_text": "microsoft corporation msft position increased mfa wealth advisors llc mfa wealth advisors llc increased position shares microsoft corporation nasdaqmsft free report nd quarter holdings channelcom reports fund owned shares chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Ullmann Wealth Partners Group LLC Has $6.72 Million Stock Position in Microsoft Corporation $MSFT",
+        "description": "Ullmann Wealth Partners Group LLC raised its position in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 4.6% in the second quarter, Holdings Channel.com reports. The institutional investor owned 13,502 shares of the software giant’s stock afte…",
+        "url": "https://www.etfdailynews.com/2025/10/01/ullmann-wealth-partners-group-llc-has-6-72-million-stock-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-01T08:36:49Z",
+        "cleaned_text": "ullmann wealth partners group llc million stock position microsoft corporation msft ullmann wealth partners group llc raised position shares microsoft corporation nasdaqmsft free report second quarter holdings channelcom reports institutional inv chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT is Coastwise Capital Group LLC’s 4th Largest Position",
+        "description": "Coastwise Capital Group LLC boosted its position in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.5% in the 2nd quarter, Holdings Channel reports. The institutional investor owned 10,975 shares of the software giant’s stock after purchasing an additi…",
+        "url": "https://www.etfdailynews.com/2025/10/01/microsoft-corporation-msft-is-coastwise-capital-group-llcs-4th-largest-position/",
+        "publishedAt": "2025-10-01T08:01:01Z",
+        "cleaned_text": "microsoft corporation msft coastwise capital group llcs th largest position coastwise capital group llc boosted position microsoft corporation nasdaqmsft free report nd quarter holdings channel reports institutional investor owned sha chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Buska Wealth Management LLC Has $333,000 Stake in Microsoft Corporation $MSFT",
+        "description": "Buska Wealth Management LLC decreased its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 5.1% in the 2nd quarter, HoldingsChannel.com reports. The institutional investor owned 670 shares of the software giant’s stock after selling 36 …",
+        "url": "https://www.etfdailynews.com/2025/10/04/buska-wealth-management-llc-has-333000-stake-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-04T07:24:52Z",
+        "cleaned_text": "buska wealth management llc stake microsoft corporation msft buska wealth management llc decreased stake shares microsoft corporation nasdaqmsft free report nd quarter holdingschannelcom reports institutional investor owne chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Quantum Financial Advisors LLC Sells 450 Shares of Microsoft Corporation $MSFT",
+        "description": "Quantum Financial Advisors LLC reduced its holdings in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 3.0% in the 2nd quarter, according to its most recent filing with the Securities and Exchange Commission. The firm owned 14,703 shares of the…",
+        "url": "https://www.etfdailynews.com/2025/10/01/quantum-financial-advisors-llc-sells-450-shares-of-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-01T09:08:58Z",
+        "cleaned_text": "quantum financial advisors llc sells shares microsoft corporation msft quantum financial advisors llc reduced holdings shares microsoft corporation nasdaqmsft free report nd quarter according recent filing securities chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Holdings Decreased by Marshall & Sullivan Inc. WA",
+        "description": "Marshall & Sullivan Inc. WA reduced its position in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 6.2% during the 2nd quarter, according to the company in its most recent filing with the Securities and Exchange Commission (SEC). The fund owned 33,864 s…",
+        "url": "https://www.etfdailynews.com/2025/09/30/microsoft-corporation-msft-holdings-decreased-by-marshall-sullivan-inc-wa/",
+        "publishedAt": "2025-09-30T07:08:49Z",
+        "cleaned_text": "microsoft corporation msft holdings decreased marshall sullivan inc wa marshall amp sullivan inc wa reduced position microsoft corporation nasdaqmsft free report nd quarter according company recent filing chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Sen. Sheldon Whitehouse Sells Off Shares of Microsoft Corporation (NASDAQ:MSFT)",
+        "description": "Senator Sheldon Whitehouse (D-Rhode Island) recently sold shares of Microsoft Corporation (NASDAQ:MSFT). In a filing disclosed on October 03rd, the Senator disclosed that they had sold between $15,001 and $50,000 in Microsoft stock on September 4th. Senator S…",
+        "url": "https://www.etfdailynews.com/2025/10/04/sen-sheldon-whitehouse-sells-off-shares-of-microsoft-corporation-nasdaqmsft/",
+        "publishedAt": "2025-10-04T06:06:42Z",
+        "cleaned_text": "sen sheldon whitehouse sells shares microsoft corporation nasdaqmsft senator sheldon whitehouse drhode island recently sold shares microsoft corporation nasdaqmsft filing disclosed october rd senator disclosed sold chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Shares Acquired by Livforsakringsbolaget Skandia Omsesidigt",
+        "description": "Livforsakringsbolaget Skandia Omsesidigt increased its holdings in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 17.3% during the 2nd quarter, according to the company in its most recent disclosure with the Securities & Exchange Commission. T…",
+        "url": "https://www.etfdailynews.com/2025/09/29/microsoft-corporation-msft-shares-acquired-by-livforsakringsbolaget-skandia-omsesidigt/",
+        "publishedAt": "2025-09-29T07:10:48Z",
+        "cleaned_text": "microsoft corporation msft shares acquired livforsakringsbolaget skandia omsesidigt livforsakringsbolaget skandia omsesidigt increased holdings shares microsoft corporation nasdaqmsft free report nd quarter according company chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Chapin Davis Inc. Cuts Position in Microsoft Corporation $MSFT",
+        "description": "Chapin Davis Inc. reduced its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 25.3% in the second quarter, Holdings Channel reports. The firm owned 32,066 shares of the software giant’s stock after selling 10,883 shares during the peri…",
+        "url": "https://www.etfdailynews.com/2025/10/03/chapin-davis-inc-cuts-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-03T08:43:00Z",
+        "cleaned_text": "chapin davis inc cuts position microsoft corporation msft chapin davis inc reduced stake shares microsoft corporation nasdaqmsft free report second quarter holdings channel reports firm owned shares softwa chars",
+        "sentiment_polarity": 0.06666666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Annex Advisory Services LLC Has $57.97 Million Stake in Microsoft Corporation $MSFT",
+        "description": "Annex Advisory Services LLC boosted its holdings in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 7.1% in the 2nd quarter, according to its most recent filing with the Securities & Exchange Commission. The institutional investor owned 116,541 shares of…",
+        "url": "https://www.etfdailynews.com/2025/10/01/annex-advisory-services-llc-has-57-97-million-stake-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-01T08:36:52Z",
+        "cleaned_text": "annex advisory services llc million stake microsoft corporation msft annex advisory services llc boosted holdings microsoft corporation nasdaqmsft free report nd quarter according recent filing securities amp exchang chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Abacus Wealth Partners LLC Buys 351 Shares of Microsoft Corporation $MSFT",
+        "description": "Abacus Wealth Partners LLC lifted its stake in shares of Microsoft Corporation (NASDAQ:MSFT – Free Report) by 4.8% during the 2nd quarter, according to its most recent 13F filing with the Securities and Exchange Commission. The fund owned 7,635 shares of the …",
+        "url": "https://www.etfdailynews.com/2025/10/02/abacus-wealth-partners-llc-buys-351-shares-of-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-02T08:04:50Z",
+        "cleaned_text": "abacus wealth partners llc buys shares microsoft corporation msft abacus wealth partners llc lifted stake shares microsoft corporation nasdaqmsft free report nd quarter according recent f filing securities chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT is Matthew Goff Investment Advisor LLC’s Largest Position",
+        "description": "Matthew Goff Investment Advisor LLC cut its position in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.2% during the second quarter, Holdings Channel reports. The firm owned 116,527 shares of the software giant’s stock after selling 1,371 shares durin…",
+        "url": "https://www.etfdailynews.com/2025/09/29/microsoft-corporation-msft-is-matthew-goff-investment-advisor-llcs-largest-position/",
+        "publishedAt": "2025-09-29T07:10:49Z",
+        "cleaned_text": "microsoft corporation msft matthew goff investment advisor llcs largest position matthew goff investment advisor llc cut position microsoft corporation nasdaqmsft free report second quarter holdings channel reports firm owned shares chars",
+        "sentiment_polarity": 0.06666666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT Stake Reduced by Mandatum Life Insurance Co Ltd",
+        "description": "Mandatum Life Insurance Co Ltd cut its stake in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.0% during the 2nd quarter, HoldingsChannel reports. The firm owned 22,096 shares of the software giant’s stock after selling 231 shares during the quarter. …",
+        "url": "https://www.etfdailynews.com/2025/09/29/microsoft-corporation-msft-stake-reduced-by-mandatum-life-insurance-co-ltd/",
+        "publishedAt": "2025-09-29T08:32:49Z",
+        "cleaned_text": "microsoft corporation msft stake reduced mandatum life insurance co ltd mandatum life insurance co ltd cut stake microsoft corporation nasdaqmsft free report nd quarter holdingschannel reports firm owned shares software chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Microsoft Corporation $MSFT is Bouvel Investment Partners LLC’s 6th Largest Position",
+        "description": "Bouvel Investment Partners LLC lifted its holdings in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 1.7% during the 2nd quarter, according to the company in its most recent Form 13F filing with the SEC. The firm owned 19,805 shares of the software gian…",
+        "url": "https://www.etfdailynews.com/2025/10/01/microsoft-corporation-msft-is-bouvel-investment-partners-llcs-6th-largest-position/",
+        "publishedAt": "2025-10-01T07:20:55Z",
+        "cleaned_text": "microsoft corporation msft bouvel investment partners llcs th largest position bouvel investment partners llc lifted holdings microsoft corporation nasdaqmsft free report nd quarter according company recent form f filing wit chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Proathlete Wealth Management LLC Grows Stock Holdings in Microsoft Corporation $MSFT",
+        "description": "Proathlete Wealth Management LLC raised its stake in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 0.3% in the 2nd quarter, according to the company in its most recent filing with the Securities and Exchange Commission (SEC). The firm owned 11,388 shar…",
+        "url": "https://www.etfdailynews.com/2025/10/03/proathlete-wealth-management-llc-grows-stock-holdings-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-03T07:54:52Z",
+        "cleaned_text": "proathlete wealth management llc grows stock holdings microsoft corporation msft proathlete wealth management llc raised stake microsoft corporation nasdaqmsft free report nd quarter according company recent filing securiti chars",
+        "sentiment_polarity": 0.2,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ETF Daily News",
+        "author": "MarketBeat News",
+        "title": "Scott Capital Advisors LLC Has $6.66 Million Stock Position in Microsoft Corporation $MSFT",
+        "description": "Scott Capital Advisors LLC lessened its holdings in Microsoft Corporation (NASDAQ:MSFT – Free Report) by 10.9% during the second quarter, according to the company in its most recent Form 13F filing with the Securities & Exchange Commission. The institutional …",
+        "url": "https://www.etfdailynews.com/2025/10/01/scott-capital-advisors-llc-has-6-66-million-stock-position-in-microsoft-corporation-msft/",
+        "publishedAt": "2025-10-01T08:00:54Z",
+        "cleaned_text": "scott capital advisors llc million stock position microsoft corporation msft scott capital advisors llc lessened holdings microsoft corporation nasdaqmsft free report second quarter according company recent form f filing w chars",
+        "sentiment_polarity": 0.13333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "GlobeNewswire",
+        "author": "Research and Markets",
+        "title": "AI in Financial Planning and Analysis Market to Grow by Over $48 Billion by 2029 - Generative AI and Conversational Analytics Fuel Industry Growth",
+        "description": "Key market opportunities in AI for financial planning and analysis include the rise of generative AI and conversational analytics, transition to prescriptive and autonomous finance, and the emergence of composable platforms. Growth is driven by increased busi…",
+        "url": "https://www.globenewswire.com/news-release/2025/09/30/3158448/28124/en/AI-in-Financial-Planning-and-Analysis-Market-to-Grow-by-Over-48-Billion-by-2029-Generative-AI-and-Conversational-Analytics-Fuel-Industry-Growth.html",
+        "publishedAt": "2025-09-30T11:09:00Z",
+        "cleaned_text": "ai financial planning analysis market grow billion generative ai conversational analytics fuel industry growth dublin sept globe newswire ai financial planning analysis market added researchandmarketscoms offering ai financial planning analysis chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "GlobeNewswire",
+        "author": "Research and Markets",
+        "title": "Generative AI in the Fintech Market 2025-2029: Growth Opportunities in Fraud Detection, Business Analytics & Reporting, Quantitative & Asset Management, Virtual Assistance, and Customer Behavior Analytics",
+        "description": "The generative AI in fintech market offers major opportunities in hyper-personalization, operational efficiency, and AI proliferation. Key areas include fraud detection, analytics, and customer insights across global regions, with significant vendor engagemen…",
+        "url": "https://www.globenewswire.com/news-release/2025/09/30/3158481/28124/en/Generative-AI-in-the-Fintech-Market-2025-2029-Growth-Opportunities-in-Fraud-Detection-Business-Analytics-Reporting-Quantitative-Asset-Management-Virtual-Assistance-and-Customer-Beh.html",
+        "publishedAt": "2025-09-30T11:34:00Z",
+        "cleaned_text": "generative ai fintech market growth opportunities fraud detection business analytics reporting quantitative asset management virtual assistance customer behavior analytics dublin sept globe newswire generative ai fintech market added researchandmarketscoms offering generative ai fintech market expected exp chars",
+        "sentiment_polarity": -0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Financial Post",
+        "author": "Bloomberg News",
+        "title": "OpenAI tops SpaceX as world’s most valuable startup with US$500 billion valuation",
+        "description": "OpenAI is helping employees sell shares at a US$500 billion valuation, propelling it past SpaceX as the world’s largest startup. Read more.",
+        "url": "https://financialpost.com/technology/openai-tops-spacex-as-worlds-most-valuable-startup-with-us500-billion-valuation",
+        "publishedAt": "2025-10-02T15:45:13Z",
+        "cleaned_text": "openai tops spacex worlds valuable startup us billion valuation openai completed deal help employees sell shares company us billion valuation propelling chatgpt owner past elon musks spacex become worlds largest startup chars",
+        "sentiment_polarity": -0.25,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Ndtvprofit.com",
+        "author": "Bloomberg News",
+        "title": "Trump's $100,000 H-1B Fee Draws Rare Rebuke From US Business",
+        "description": "A coalition of business groups warned President Donald Trump that a newly announced $100,000 fee for H-1B visa applications risks harming the US economy and urged the administration to avoid changes to the skilled worker program that impose added burdens on c…",
+        "url": "https://www.ndtvprofit.com/business/trumps-100000-h-1b-fee-draws-rare-rebuke-from-us-business",
+        "publishedAt": "2025-10-04T04:22:37Z",
+        "cleaned_text": "trumps hb fee draws rare rebuke us business coalition business groups warned president donald trump newly announced fee hb visa applications risks harming us economy urged administration avoid changes chars",
+        "sentiment_polarity": 0.21818181818181817,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "GlobeNewswire",
+        "author": "Research and Markets",
+        "title": "North America Pluggable Optics for Data Center Market Analysis 2021-2031 - Significant 800G Coherent Pluggable Optic Deployments Marked for 2025-2026",
+        "description": "Growing demand for high-speed optical communication solutions is driven by data center expansion, IoT proliferation, and rising data traffic in North America, particularly in the US. Key market opportunities lie in the adoption of 800G optics and supporting d…",
+        "url": "https://www.globenewswire.com/news-release/2025/09/29/3157841/28124/en/North-America-Pluggable-Optics-for-Data-Center-Market-Analysis-2021-2031-Significant-800G-Coherent-Pluggable-Optic-Deployments-Marked-for-2025-2026.html",
+        "publishedAt": "2025-09-29T13:41:00Z",
+        "cleaned_text": "north america pluggable optics data center market analysis significant g coherent pluggable optic deployments marked dublin sept globe newswire north america pluggable optics data center market report scope segmentation dynamics competitive analysis added chars",
+        "sentiment_polarity": 0.155,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "GlobeNewswire",
+        "author": "Research and Markets",
+        "title": "Growth and Investment Opportunities in the AI in Oncology Market 2025-2029: A Global Industry Analysis",
+        "description": "The AI in oncology market is poised for significant growth driven by increasing oncological data complexity, demand for personalized medicine, and advancements in AI technology. Key opportunities lie in software solutions and services for various cancer types…",
+        "url": "https://www.globenewswire.com/news-release/2025/10/01/3159810/28124/en/Growth-and-Investment-Opportunities-in-the-AI-in-Oncology-Market-2025-2029-A-Global-Industry-Analysis.html",
+        "publishedAt": "2025-10-01T16:25:00Z",
+        "cleaned_text": "growth investment opportunities ai oncology market global industry analysis dublin oct globe newswire ai oncology market added researchandmarketscoms offering ai oncology market anticipated expand significantly chars",
+        "sentiment_polarity": 0.1875,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Livemint",
+        "author": "Garvit Bhirani",
+        "title": "CoreWeave lands $14 billion AI deal with Meta, stock climbs over 15% on Wall Street",
+        "description": "CoreWeave Inc. signed a deal with Meta Platforms Inc. to provide $14.2 billion in computing power. Its shares jumped over 15% after the announcement. This follows CoreWeave's recent agreement with OpenAI, highlighting the increasing demand for AI infrastructu…",
+        "url": "https://www.livemint.com/companies/coreweave-lands-14-billion-ai-deal-with-meta-stock-climbs-over-15-on-wall-street-11759238488137.html",
+        "publishedAt": "2025-09-30T14:05:50Z",
+        "cleaned_text": "coreweave lands billion ai deal meta stock climbs wall street coreweave inc september signed agreement provide meta platforms inc billion computing power underscoring significant expenses involved creating operating chars",
+        "sentiment_polarity": 0.375,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "GlobeNewswire",
+        "author": "Research and Markets",
+        "title": "Data Center Servers Market Opportunities and Strategies to 2034 | Data Center Server Market Sees Modular, High-Density, and AI-Optimized Solutions Transform Infrastructure",
+        "description": "Growth is driven by AI, cloud adoption, IoT expansion, and 5G rollout, while cybersecurity threats and energy demands pose challenges. North America leads the market, but Asia-Pacific is expected to see the fastest growth. Rack servers will dominate product d…",
+        "url": "https://www.globenewswire.com/news-release/2025/09/29/3157459/28124/en/Data-Center-Servers-Market-Opportunities-and-Strategies-to-2034-Data-Center-Server-Market-Sees-Modular-High-Density-and-AI-Optimized-Solutions-Transform-Infrastructure.html",
+        "publishedAt": "2025-09-29T08:01:00Z",
+        "cleaned_text": "data center servers market opportunities strategies data center server market sees modular highdensity aioptimized solutions transform infrastructure dublin sept globe newswire data center servers market opportunities strategies report added researchandmarketscoms offering global data center se chars",
+        "sentiment_polarity": -0.08,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Financial Post",
+        "author": "Martin Pelletier",
+        "title": "How the Fed is juicing the markets, from share buybacks to AI bets",
+        "description": "Martin Pelletier: Investors would be wise to look beyond the hype and ask if this is organic growth or financial engineering",
+        "url": "https://financialpost.com/investing/fed-juicing-markets-share-buybacks-ai-bets",
+        "publishedAt": "2025-09-29T10:00:15Z",
+        "cleaned_text": "fed juicing markets share buybacks ai bets united states federal reserve played central role past years inflating asset prices aggressive monetary policy content reserved subscribers subscr chars",
+        "sentiment_polarity": -0.125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Livemint",
+        "author": "list.metadata.agency",
+        "title": "Palantir Rebuts Claims of Security Flaws After Stock Falls",
+        "description": "Palantir Technologies Inc.’s stock fell more than 8% on Friday following a report that its battlefield communications system, along with that of defense tech firm Anduril Industries Inc., was seriously flawed — a claim both companies said was out of date and …",
+        "url": "https://www.livemint.com/companies/news/palantir-rebuts-claims-of-security-flaws-after-stock-falls-11759515142146.html",
+        "publishedAt": "2025-10-03T18:12:21Z",
+        "cleaned_text": "palantir rebuts claims security flaws stock falls palantir technologies incs stock fell friday following report battlefield communications system along defense tech firm anduril industries inc seriousl chars",
+        "sentiment_polarity": -0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    }
+]

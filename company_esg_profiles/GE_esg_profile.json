@@ -1,0 +1,30 @@
+{
+    "ticker": "GE",
+    "total_analyzed_articles": 96,
+    "average_overall_sentiment": 0.0737508860393905,
+    "esg_breakdown": {
+        "environmental": {
+            "positive_events": 1,
+            "negative_events": 0,
+            "neutral_events": 0,
+            "average_sentiment_for_events": 0.2393939393939394,
+            "thematic_score": 0.7718181818181817
+        },
+        "social": {
+            "positive_events": 0,
+            "negative_events": 0,
+            "neutral_events": 0,
+            "average_sentiment_for_events": 0.0,
+            "thematic_score": 0.0
+        },
+        "governance": {
+            "positive_events": 0,
+            "negative_events": 0,
+            "neutral_events": 0,
+            "average_sentiment_for_events": 0.0,
+            "thematic_score": 0.0
+        }
+    },
+    "final_esg_score": 0.25727272727272726,
+    "last_updated": "2025-09-30T21:00:48Z"
+}

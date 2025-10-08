@@ -1,0 +1,1730 @@
+[
+    {
+        "source": "Gizmodo.com",
+        "author": "Bruce Gil",
+        "title": "Ford CEO Predicts Trump’s EV Policies Could Cut Demand in Half",
+        "description": "Ford CEO Jim Farley's comments came on the day the EV tax credit ended in the US.",
+        "url": "https://gizmodo.com/ford-ceo-predicts-trumps-ev-policies-could-cut-demand-in-half-2000665844",
+        "publishedAt": "2025-09-30T21:00:48Z",
+        "cleaned_text": "ford ceo predicts trumps ev policies could cut demand half fords top boss sounding alarm electric vehicles warning president donald trumps policies hurting industry speaking ford pro accelerate conference detroit tuesda chars",
+        "sentiment_polarity": 0.16666666666666669,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Gizmodo.com",
+        "author": "Ed Cara",
+        "title": "Woman’s Bruising From a Massage Gun Was a Sign of Something Far Worse: Scurvy",
+        "description": "Though rare today, cases of scurvy in the U.S. appear to be on the rise.",
+        "url": "https://gizmodo.com/womans-bruising-from-a-massage-gun-was-a-sign-of-something-far-worse-scurvy-2000666835",
+        "publishedAt": "2025-10-02T20:25:02Z",
+        "cleaned_text": "womans bruising massage gun sign something far worse scurvy yearold womans bruising massage gun ended cause stranger anyone could expected recent report doctors documented woman developed rare conditi chars",
+        "sentiment_polarity": -9.25185853854297e-18,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "STEVE KARNOWSKI and MARC LEVY",
+        "title": "Regulators approve disputed $6.2B takeover of Minnesota Power by investment group",
+        "description": "Minnesota regulators voted unanimously Friday to approve an investment group's takeover of a power company over the objections of the state attorney general,...",
+        "url": "https://finance.yahoo.com/news/regulators-approve-disputed-6-2b-174708312.html",
+        "publishedAt": "2025-10-03T17:47:08Z",
+        "cleaned_text": "regulators approve disputed b takeover minnesota power investment group minneapolis ap minnesota regulators voted unanimously friday approve investment groups takeover power company objections state attorney general big industrial electrici chars",
+        "sentiment_polarity": 0.02500000000000001,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "The Verge",
+        "author": "Andrew J. Hawkins",
+        "title": "Ford’s CEO isn’t impressed with Apple CarPlay Ultra",
+        "description": "The list of car companies looking askance at Apple’s newly release, all-encompassing version of CarPlay is growing longer. In an interview on Decoder, Ford CEO Jim Farley said he is taking a wait-and-see approach about whether to authorize Apple CarPlay Ultra…",
+        "url": "https://www.theverge.com/transportation/786376/ford-jim-farley-apple-carplay-ultra-decoder",
+        "publishedAt": "2025-09-29T12:13:33Z",
+        "cleaned_text": "fords ceo isnt impressed apple carplay ultra decoder ford ceo jim farley says hes fan execution apple carplay ultra decoder ford ceo jim farley says hes fan execution chars",
+        "sentiment_polarity": 1.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Kim LaCapria",
+        "title": "Elon Musk points fingers following mass exodus of employees: 'Bitter enemies'",
+        "description": "Musk's entanglements and public spats tend to have a visible impact on Tesla's fortunes.",
+        "url": "https://finance.yahoo.com/news/elon-musk-points-fingers-following-000500123.html",
+        "publishedAt": "2025-10-03T00:05:00Z",
+        "cleaned_text": "elon musk points fingers following mass exodus employees bitter enemies two highprofile tech titans squabbling according futurism round spat hinged purported talent exodus xai tesla ceo elon musk fuming outlets head chars",
+        "sentiment_polarity": -0.10000000000000002,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "New Atlas",
+        "author": "Ian Baker",
+        "title": "NASA moon rover project pushes extreme battery tech to its limits",
+        "description": "It’s hard to think of a more challenging environment for an automotive battery than the surface of the Moon, and preparations for NASA’s Artemis program give us a chance to contrast the pioneering technology of the 1970s with where we are 50 years later.Conti…",
+        "url": "https://newatlas.com/space/gm-battery-tech-lunar-rover/",
+        "publishedAt": "2025-10-03T02:17:23Z",
+        "cleaned_text": "nasa moon rover project pushes extreme battery tech limits hard think challenging environment automotive battery surface moon preparations nasas artemis program give us chance contrast pioneering tech chars",
+        "sentiment_polarity": 0.027777777777777773,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "The Atlantic",
+        "author": "Scott W. Stern",
+        "title": "There Is No Green Transition Without Consequences",
+        "description": "A new book argues that simply replacing fossil-fuel extraction with critical-mineral mining is no way out of the climate crisis.",
+        "url": "https://www.theatlantic.com/books/2025/10/extraction-mineral-mining-thea-riofrancos-book-review/684214/",
+        "publishedAt": "2025-10-02T19:06:00Z",
+        "cleaned_text": "green transition without consequences us politics currently allow vanishingly areas bipartisan consensus one thing government officials kinds tend agree importance mining particular seek chars",
+        "sentiment_polarity": -0.011111111111111118,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "9to5Mac",
+        "author": "Ben Lovejoy",
+        "title": "Here’s my top 10 list of Apple and non-Apple tech – what’s yours?",
+        "description": "When it comes to favorite technology, Apple gets a double win from me. My MacBook Pro is my single most important piece of tech, and the Apple ecosystem is absolutely core to my approach to a whole range of things, across both work and leisure.\n\n\n\nBut I also …",
+        "url": "https://9to5mac.com/2025/10/03/heres-my-top-10-list-of-apple-and-non-apple-tech-whats-yours/",
+        "publishedAt": "2025-10-03T16:00:00Z",
+        "cleaned_text": "heres top list apple nonapple tech whats comes favorite technology apple gets double win macbook pro single important piece tech apple ecosystem absolutely core approach whole r chars",
+        "sentiment_polarity": 0.3160714285714286,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Al Jazeera English",
+        "author": "Al Jazeera",
+        "title": "US takes a stake in another firm, this time a large lithium mine",
+        "description": "Vancouver-based Lithium Americas is developing one of world's largest lithium mines in northern Nevada.",
+        "url": "https://www.aljazeera.com/economy/2025/10/1/us-takes-a-stake-in-another-firm-this-time-a-large-lithium-mine",
+        "publishedAt": "2025-10-01T18:23:59Z",
+        "cleaned_text": "us takes stake another firm time large lithium mine united states government taking minority stake lithium americas company developing one worlds largest lithium mines northern nevada department energy ta chars",
+        "sentiment_polarity": 0.007142857142857131,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Erik Kobayashi-Solomon, Contributor, \n Erik Kobayashi-Solomon, Contributor\n https://www.forbes.com/sites/erikkobayashisolomon/",
+        "title": "This Innovative New Community Fortifies The Local Electric Grid",
+        "description": "A new solar-powered subdivision in Michigan that networks batteries together to form a virtual power plant offers a glimpse of the clean, resilient grid of the future.",
+        "url": "https://www.forbes.com/sites/erikkobayashisolomon/2025/10/02/this-innovative-new-community-fortifies-the-local-electric-grid/",
+        "publishedAt": "2025-10-02T12:30:00Z",
+        "cleaned_text": "innovative new community fortifies local electric grid walkway viridian community ann arbor michigan model net zero energy community thrive collaborative economics renewable energy remain attractive despite tariffs chinese eq chars",
+        "sentiment_polarity": 0.2393939393939394,
+        "esg_themes_identified": {
+            "environmental": true,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "positive_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "thestreet.com",
+        "title": "Rivian reveals concerning shift in consumer behavior",
+        "description": "Electric vehicle sales were stronger than expected in the third quarter, leading to a record-breaking three months for OEMs like Ford (F) , General Motors (GM) and Tesla (TSLA) . \nBut in this case, a rising tide hasn't lifted all boats for EV makers. \nEV make…",
+        "url": "https://biztoc.com/x/55100d33f37690ae",
+        "publishedAt": "2025-10-03T13:34:25Z",
+        "cleaned_text": "rivian reveals concerning shift consumer behavior electric vehicle sales stronger expected third quarter leading recordbreaking three months oems like ford f general motors gm tesla tsla case chars",
+        "sentiment_polarity": -0.016666666666666663,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Tim.blog",
+        "author": "Tim Ferriss",
+        "title": "The Tim Ferriss Show Transcripts: James Nestor — Breathing Protocols to Reboot Your Health, Fix Your Sleep, and Boost Performance (#829)",
+        "description": "Please enjoy this transcript of my interview with James Nestor (@MrJamesNestor), a science journalist and the author of the international bestseller Breath: The New Science of a Lost Art, with more than three million copies sold in 44 languages. Breath was na…",
+        "url": "https://tim.blog/2025/09/30/james-nestor-breath-transcript/",
+        "publishedAt": "2025-09-30T19:19:01Z",
+        "cleaned_text": "tim ferriss show transcripts james nestor breathing protocols reboot health fix sleep boost performance please enjoy transcript interview james nestor mrjamesnestor science journalist author international bestseller breath new science lost art chars",
+        "sentiment_polarity": 0.1787878787878788,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Marie Sapirie, Contributor, \n Marie Sapirie, Contributor\n https://www.forbes.com/sites/taxnotes/people/mariesapirie/",
+        "title": "The EV Credit Is Dead. Long Live The EV Credit?",
+        "description": "Marie Sapirie argues that the section 30D electric vehicle credit introduced rules that will continue to influence tax policy.",
+        "url": "https://www.forbes.com/sites/taxnotes/2025/09/29/the-ev-credit-is-dead-long-live-the-ev-credit/",
+        "publishedAt": "2025-09-29T14:36:34Z",
+        "cleaned_text": "ev credit dead long live ev credit milan italy december general picture shows painted road sign showing electric car charging station december milan italy photo emanuele cremaschigetty images gett chars",
+        "sentiment_polarity": -0.015909090909090907,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Chris Katje",
+        "title": "General Motors, Ford Hit Record EV Deliveries In Q3: Tax Credit Expiration Or Lasting Growth?",
+        "description": "Ford Motor Co (NYSE:F) and General Motors Co (NYSE:GM) both reported record electric vehicle sales in the third quarter. While this could be good news for...",
+        "url": "https://finance.yahoo.com/news/general-motors-ford-hit-record-181125070.html",
+        "publishedAt": "2025-10-02T18:11:25Z",
+        "cleaned_text": "general motors ford hit record ev deliveries q tax credit expiration lasting growth ford motor co nysef general motors co nysegm reported record electric vehicle sales third quarter could good news growing adoption evs us chars",
+        "sentiment_polarity": 0.16,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "PEOPLE",
+        "author": "Sam Gillette",
+        "title": "Meta Builds AI Center the Size of 70 Football Fields. Residents Near Similar Facility Say They're 'Scared to Drink Our Own Water'",
+        "description": "“It feels like we’re fighting an unwinnable battle that we didn’t sign up for,” said Beverly Morris, who lives near Meta's data center in Georgia",
+        "url": "https://people.com/meta-builds-ai-data-center-size-of-70-football-fields-11821565",
+        "publishedAt": "2025-10-01T21:56:35Z",
+        "cleaned_text": "meta builds ai center size football fields residents near similar facility say theyre scared drink water need know massive ai data center built rural louisiana meta residents georgia say theyre navigating poor water supply company began constructing sim chars",
+        "sentiment_polarity": -0.07142857142857142,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Thedailyupside.com",
+        "author": "Sean Craig",
+        "title": "GM Makes a Power Move, Shifting Focus from EVs Back to Gas Engines",
+        "description": "Sales of new electric vehicles fell 6.3% year-over-year in the second quarter, according to Cox Automotive analysts.",
+        "url": "https://www.thedailyupside.com/industries/electric-vehicles/gm-reverses-course-on-electric-vehicles-at-home-restarts-ev-engine-in-china/",
+        "publishedAt": "2025-10-01T10:30:00Z",
+        "cleaned_text": "gm makes power move shifting focus evs back gas engines general motors deserves credit turning secondlargest electric vehicle seller united states earlier year sales may leapfrogging fords trai chars",
+        "sentiment_polarity": 0.016666666666666673,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Joanwestenberg.com",
+        "author": "Joan Westenberg",
+        "title": "Remember: Kurt Vonnegut Was 47",
+        "description": "The Long Apprenticeship",
+        "url": "https://www.joanwestenberg.com/p/remember-kurt-vonnegut-was-47",
+        "publishedAt": "2025-09-29T20:19:54Z",
+        "cleaned_text": "remember kurt vonnegut fortyseven kurt vonnegut published slaughterhousefive struggling writer car salesman pr man general electric failed playwright seen war firsthand lived chars",
+        "sentiment_polarity": -0.22499999999999998,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "CleanTechnica",
+        "author": "Jake Richardson",
+        "title": "Can-Am’s Electric All-Terrain Vehicles",
+        "description": "The greatest interest in electric vehicles lies with electric cars, SUVs and trucks because they are the most commonly used vehicles, very personalized, and very big purchases for most people. They are what the mass of people own and drive, so it’s logical pe…",
+        "url": "https://cleantechnica.com/2025/10/01/can-ams-electric-all-terrain-vehicles/",
+        "publishedAt": "2025-10-01T14:26:57Z",
+        "cleaned_text": "canams electric allterrain vehicles support cleantechnicas work substack subscription stripe greatest interest electric vehicles lies electric cars suvs trucks commonly used chars",
+        "sentiment_polarity": 0.35,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Joan Michelson, Contributor, \n Joan Michelson, Contributor\n https://www.forbes.com/sites/joanmichelson2/",
+        "title": "6 Takeaways From NY Climate Week’s Tale Of Two Cities",
+        "description": "Last week's UNGA and Climate Week was a tale of two cities. Here are six key points from my Climate Week 2025 journey with business & nonprofit leaders and scientists.",
+        "url": "https://www.forbes.com/sites/joanmichelson2/2025/09/28/6-takeaways-from-ny-climate-weeks-tale-of-two-cities/",
+        "publishedAt": "2025-09-28T20:47:03Z",
+        "cleaned_text": "takeaways ny climate weeks tale two cities dominic waughray world business council sustainable development l schneider electric cso esther finidori r nest climate week photo joan michelson joan michelson chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Reason",
+        "author": "Joe Lancaster",
+        "title": "Starting Today, Electric Vehicle Buyers No Longer Get a Federal Tax Credit",
+        "description": "Governments should let consumers decide whether to switch to electric vehicles without giving them taxpayer money to do so.",
+        "url": "https://reason.com/2025/10/01/starting-today-electric-vehicle-buyers-no-longer-get-a-federal-tax-credit/",
+        "publishedAt": "2025-09-30T18:13:13Z",
+        "cleaned_text": "starting today electric vehicle buyers longer get federal tax credit yesterday last day get tax credit buying electric vehicle ev motorists apparently buying like crazy credit expired expiration bad news chars",
+        "sentiment_polarity": -0.24999999999999994,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Josh Max, Contributor, \n Josh Max, Contributor\n https://www.forbes.com/sites/joshmax/",
+        "title": "Toyota’s E-Palette Bus Launches, But Not In The USA – Yet.",
+        "description": "Toyota's bus does everything except wash the dishes.",
+        "url": "https://www.forbes.com/sites/joshmax/2025/10/02/toyotas-e-palette-bus-launches-but-not-in-the-usa--yet/",
+        "publishedAt": "2025-10-02T14:35:51Z",
+        "cleaned_text": "toyotas epalette bus launches usa yet toyotas epalette bus wowed em ces introduced fully autonomous batteryelectric modular vehicle meant support range tasks toyota envisioned partnersamazon uber pizza hut chars",
+        "sentiment_polarity": 0.4,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "China to implement export permits for electric vehicles in 2026",
+        "description": "The country’s Ministry of Commerce stated that this measure aims to foster the \"healthy development\" of the EV industry.",
+        "url": "https://www.just-auto.com/news/china-electric-vehicles/",
+        "publishedAt": "2025-09-29T10:32:29Z",
+        "cleaned_text": "china implement export permits electric vehicles china announced starting january electric vehicle ev manufacturers required obtain export permits countrys ministry commerce stated measure aims chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Reuters",
+        "title": "China's BYD forecasts exports to top 20% of 2025 sales, SCMP reports",
+        "description": "HONG KONG (Reuters) -Chinese electric vehicle maker BYD Co forecast exports will make up about 20% of its global sales this year helped by new model launches...",
+        "url": "https://finance.yahoo.com/news/chinas-byd-forecasts-exports-top-023732388.html",
+        "publishedAt": "2025-09-29T02:37:32Z",
+        "cleaned_text": "chinas byd forecasts exports top sales scmp reports hong kong reuters chinese electric vehicle maker byd co forecast exports make global sales year helped new model launches south china morning post reported chars",
+        "sentiment_polarity": 0.1590909090909091,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "By Nora Eckert",
+        "title": "Car executives fear a collapse in EV sales as US tax subsidy vanishes",
+        "description": "\"It's a game-changer,\" Ford CEO Jim Farley said during a Detroit event on Tuesday, just hours before the federal subsidy expired.  Farley said he would not...",
+        "url": "https://finance.yahoo.com/news/car-executives-fear-collapse-ev-165513222.html",
+        "publishedAt": "2025-10-01T16:55:13Z",
+        "cleaned_text": "car executives fear collapse ev sales us tax subsidy vanishes nora eckert detroit reuters automotive executives bracing freefall us electricvehicle sales following disappearance critical tax break buyers game chars",
+        "sentiment_polarity": -0.13333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "MARC LEVY",
+        "title": "Federal safety board tells Philadelphia's mass transit agency to shelve railcars implicated in fires",
+        "description": "Federal transportation safety officials told Philadelphia's mass transit agency this week that it should shelve an aging electric railcar model that is...",
+        "url": "https://www.yahoo.com/news/articles/federal-safety-board-tells-philadelphias-224905840.html",
+        "publishedAt": "2025-10-01T22:49:05Z",
+        "cleaned_text": "federal safety board tells philadelphias mass transit agency shelve railcars implicated fires harrisburg pa ap federal transportation safety officials told philadelphias mass transit agency week shelve aging electric railcar model heavily used region chars",
+        "sentiment_polarity": -0.30000000000000004,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Yahoo Finance",
+        "title": "GM Q3 sales jump 8%, matching rival Ford",
+        "description": "General Motors matched its rival Ford with robust US third quarter sales, with both gas-powered and electric vehicles driving the gains.",
+        "url": "https://finance.yahoo.com/news/gm-q3-sales-jump-8-matching-rival-ford-162632652.html",
+        "publishedAt": "2025-10-01T16:26:32Z",
+        "cleaned_text": "gm q sales jump matching rival ford general motors gm matched rival ford robust us third quarter sales gaspowered electric vehicles driving gains largest big three automaker volume said q sales chars",
+        "sentiment_polarity": 0.016666666666666673,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "Mercedes-Benz to integrate sustainable aluminium in EV production – report",
+        "description": "The aluminium, which is sourced through a collaboration with Norsk Hydro, is utilised in the construction of the company’s new electric CLA model.",
+        "url": "https://www.just-auto.com/news/mercedes-benz-aluminium-ev/",
+        "publishedAt": "2025-09-29T17:27:02Z",
+        "cleaned_text": "mercedesbenz integrate sustainable aluminium ev production report mercedesbenz making strides reducing environmental impact electric vehicles evs incorporating lowcarbon aluminium production process reuters reported citing executi chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": true,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "TechRadar",
+        "author": "Leon Poultney",
+        "title": "I rode the BMW CE 02 e-motorbike and it is one of the finest applications of electrification in the two-wheeled world",
+        "description": "Compact, cool and a joy to ride, BMW's CE 02 shows how EVs can make a difference",
+        "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/i-rode-the-bmw-ce-02-e-motorbike-and-it-is-one-of-the-finest-applications-of-electrification-in-the-two-wheeled-world",
+        "publishedAt": "2025-10-04T01:00:00Z",
+        "cleaned_text": "rode bmw ce emotorbike one finest applications electrification twowheeled world funky electric motorcycle comes two power outputskw kw options ridden basic licensescompact cool stupidly fun ride electric motorcy chars",
+        "sentiment_polarity": 0.21666666666666665,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Nathan Goldman, Contributor, \n Nathan Goldman, Contributor\n https://www.forbes.com/sites/nathangoldman/",
+        "title": "The $7,500 EV Tax Credit Gone Is Gone. Who Will Bear The Higher Costs?",
+        "description": "The $7,500 EV tax credit is no more. What is the future of the EV industry, and will the automakers or the consumers bear the burden of the higher costs?",
+        "url": "https://www.forbes.com/sites/nathangoldman/2025/10/01/who-will-bear-the-burden-of-the-disappearing-7500-ev-tax-credit/",
+        "publishedAt": "2025-10-01T09:00:00Z",
+        "cleaned_text": "ev tax credit gone gone bear higher costs ev production line advanced automated smart factory high performance electric car manufacturing car batteries installation electric vehicles assembly line automotive plant getty chars",
+        "sentiment_polarity": 0.25607142857142856,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Laurence Iliff",
+        "title": "EV sales expected to crash without U.S. tax credit; adoption could slow for years to come",
+        "description": "EV adoption is slowing after the tax credit repeal, but analysts still see U.S. market share climbing toward 25 percent by 2030.",
+        "url": "https://finance.yahoo.com/news/ev-sales-expected-crash-without-132051667.html",
+        "publishedAt": "2025-10-02T13:20:51Z",
+        "cleaned_text": "ev sales expected crash without us tax credit adoption could slow years come repeal us electric vehicle tax credit wont crash ev sales fourth quarter could slow pace adoption years come according industry forecasts market share chars",
+        "sentiment_polarity": -0.17500000000000002,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Bringatrailer.com",
+        "author": "bringatrailer",
+        "title": "V8-Powered 1953 Austin-Healey 100 BN1 Roadster",
+        "description": "This 1953 Austin-Healey 100 BN1 roadster was acquired by the seller's late father in 2014 and has been modified with the installation of a General Motors V8 engine and an automatic transmission. The red car is fitted with red and black replacement bucket seat…",
+        "url": "https://bringatrailer.com/listing/1953-austin-healey-100-roadster/",
+        "publishedAt": "2025-09-28T16:15:08Z",
+        "cleaned_text": "vpowered austinhealey bn roadster austinhealey bn roadster acquired sellers late father modified installation general motors v engine automatic transmission chars",
+        "sentiment_polarity": -0.12499999999999999,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Techdirt",
+        "author": "Mike Masnick",
+        "title": "DOGE’s “Efficiency” Theater Comes Full Circle: Trump Admin Scrambles To Rehire The Very Workers Musk Fired To “Save Money”",
+        "description": "I actually wrote this article yesterday before the government shutdown happened so I don’t really discuss that, but it sounds like we may end up going through all this again if the Trump regime goes through with its plans to use the shutdown to fire a bunch m…",
+        "url": "https://www.techdirt.com/2025/10/01/doges-efficiency-theater-comes-full-circle-trump-admin-scrambles-to-rehire-the-very-workers-musk-fired-to-save-money/",
+        "publishedAt": "2025-10-01T20:39:27Z",
+        "cleaned_text": "doges efficiency theater comes full circle trump admin scrambles rehire workers musk fired save money departmentofgovernmentunnecessaryexpenses dept actually wrote article yesterday government shutdown happened dont really discuss sounds like may chars",
+        "sentiment_polarity": 0.18333333333333335,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Faheem Tahir",
+        "title": "Cantor Fitzgerald Reaffirms Its Overweight Rating and $7.00 Price Target for EVgo, Inc. (EVGO)",
+        "description": "EVgo, Inc. (NASDAQ:EVGO), is one of the 10 Most Promising Green Stocks According to Wall Street Analysts, supported by hedge fund interest and analyst-rated ...",
+        "url": "https://finance.yahoo.com/news/cantor-fitzgerald-reaffirms-overweight-rating-232150365.html",
+        "publishedAt": "2025-10-01T23:21:50Z",
+        "cleaned_text": "cantor fitzgerald reaffirms overweight rating price target evgo inc evgo evgo inc nasdaqevgo one promising green stocks according wall street analysts supported hedge fund interest analystrated potential cantor fitzgerald reaffirms chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Digitimes",
+        "author": "Rodney Chan",
+        "title": "GM and Ford extend IRA EV tax credit through leasing strategy",
+        "description": "The US Inflation Reduction Act (IRA) officially ended the US$7,500 electric vehicle (EV) tax credit on September 30, 2025. However, General Motors (GM) and Ford have leveraged their financial arms to extend this incentive to the fourth quarter of 2025.",
+        "url": "https://www.digitimes.com/news/a20251001PD207/ira-gm-ford-vehicle-finance.html",
+        "publishedAt": "2025-10-02T23:13:28Z",
+        "cleaned_text": "gm ford extend ira ev tax credit leasing strategy save user id password subscribers prefer save login information enter user id password time visit site activate function chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "China’s NEV market begins to slow",
+        "description": "Growth weakens despite generous government and manufacturer incentives.",
+        "url": "https://www.just-auto.com/features/chinas-nev-market-begins-to-slow/",
+        "publishedAt": "2025-09-29T10:44:29Z",
+        "cleaned_text": "chinas nev market begins slow chinese automakers reported million new energy vehicle nev sales august including exports representing increase month last year according data released th chars",
+        "sentiment_polarity": -0.04090909090909092,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Si.inc",
+        "author": "Standard Intelligence Team",
+        "title": "Building a 30 PB storage cluster in the heart of SF",
+        "description": "How we spent under half a million dollars to build a 30 petabyte data storage cluster in downtown San Francisco",
+        "url": "https://si.inc/posts/the-heap/",
+        "publishedAt": "2025-10-01T15:00:41Z",
+        "cleaned_text": "building pb storage cluster heart sf built storage cluster downtown sf store million hours worth video data pretraining models solve computer use compared text llms like llamab require chars",
+        "sentiment_polarity": 0.3,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Alison Coleman, Senior Contributor, \n Alison Coleman, Senior Contributor\n https://www.forbes.com/sites/alisoncoleman/",
+        "title": "How This Agtech Startup Is Accelerating AI-First Autonomy For Agriculture",
+        "description": "Agtech startup Bonsai Robotics is using AI to tackle the challenges facing the farming industry, including a growing labor crisis.",
+        "url": "https://www.forbes.com/sites/alisoncoleman/2025/10/03/how-this-agtech-startup-is-accelerating-ai-first-autonomy-for-agriculture/",
+        "publishedAt": "2025-10-03T12:57:12Z",
+        "cleaned_text": "agtech startup accelerating aifirst autonomy agriculture bonsai robotics tyler niday watched farmers californias almond orchards struggle find enough workers keep harvest demands saw problem opportunity drawing chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Nature.com",
+        "author": "Tianqi Song, Lulu Qian",
+        "title": "Heat-rechargeable computation in DNA logic circuits and neural networks",
+        "description": "Heat recharges enzyme-free DNA circuits, enabling complex logic operations and neural networks to perform multiple computations, offering a universal energy source for molecular machines and advancing autonomous behaviours in artificial chemical systems.",
+        "url": "https://www.nature.com/articles/s41586-025-09570-2",
+        "publishedAt": "2025-10-01T00:00:00Z",
+        "cleaned_text": "heatrechargeable computation dna logic circuits neural networks yurke b turberfield j mills jr p simmel f c amp neumann j l dnafuelled molecular machine made dna nature article ads cas pubmed google chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "TechRadar",
+        "author": "Leon Poultney",
+        "title": "Yes, really – Peugeot’s next concept car will have a square steering wheel that works like a ‘video game controller’",
+        "description": "Future Peugeot models could sport a square wheel – for reasons unknown to man.",
+        "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/yes-really-peugeots-next-concept-car-will-have-a-square-steering-wheel-that-works-like-a-video-game-controller",
+        "publishedAt": "2025-09-29T21:00:00Z",
+        "cleaned_text": "yes really peugeots next concept car square steering wheel works like video game controller peugeot due unveil preview upcoming dubbed polygonthe model reported debut brands hypersquare steering wheelsteerbywire tech means wheel chars",
+        "sentiment_polarity": -0.08125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "MICHELLE CHAPMAN",
+        "title": "US takes a stake in company operating one of world's largest lithium mines in Nevada",
+        "description": "The U.S. government is taking a minority stake in Lithium Americas, a company that is developing one of the world’s largest lithium mines in northern Nevada....",
+        "url": "https://finance.yahoo.com/news/us-takes-minority-stake-company-115743152.html",
+        "publishedAt": "2025-10-01T11:57:43Z",
+        "cleaned_text": "us takes stake company operating one worlds largest lithium mines nevada us government taking minority stake lithium americas lac company developing one worlds largest lithium mines northern nevada department energy take chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "MICHELLE CHAPMAN",
+        "title": "US takes a stake in another company, this one is operating a massive lithium mine in Nevada",
+        "description": "The U.S. government is taking a minority stake in Lithium Americas, a company that is developing one of the world’s largest lithium mines in northern Nevada....",
+        "url": "https://finance.yahoo.com/news/us-takes-minority-stake-company-115743865.html",
+        "publishedAt": "2025-10-01T11:57:43Z",
+        "cleaned_text": "us takes stake another company one operating massive lithium mine nevada us government taking minority stake lithium americas company developing one worlds largest lithium mines northern nevada department energy take e chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Motorfinanceonline.com",
+        "author": "GlobalData",
+        "title": "Mid-age EVs lead UK’s swift used car sales: Autotrader",
+        "description": "The Vauxhall Corsa is currently the quickest to leave the lot, averaging only 11 days until sale so far this September.",
+        "url": "https://www.motorfinanceonline.com/news/mid-age-evs-used-car-sales-autotrader/",
+        "publishedAt": "2025-09-29T14:19:36Z",
+        "cleaned_text": "midage evs lead uks swift used car sales autotrader recent autotrader survey revealed used cars uk finding new owners average days slight increase turnover speed previous threemonth average days chars",
+        "sentiment_polarity": -0.08282828282828282,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Techpinions.com",
+        "author": "Jeff Baumgart",
+        "title": "White House moves to secure lithium stake with deal in Nevada",
+        "description": "The White House is moving forward with a deal that would allow the U.S. government to take a small equity stake in Lithium Americas, the Canadian company developing one of the world’s largest lithium mines in northern Nevada. Why it matters: This move reflect…",
+        "url": "https://techpinions.com/white-house-moves-to-secure-lithium-stake-with-deal-in-nevada/",
+        "publishedAt": "2025-09-29T13:35:00Z",
+        "cleaned_text": "white house moves secure lithium stake deal nevada white house moving forward deal would allow us government take small equity stake lithium americas canadian company developing one worlds largest lithium chars",
+        "sentiment_polarity": 0.037500000000000006,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "International Business Times",
+        "author": "John BIERS",
+        "title": "Tesla Car Sales Lifted By End Of US Electric Auto Tax Credit",
+        "description": "Tesla reported higher global third-quarter auto deliveries on Thursday, joining a broad slate of automakers seeing a surge in electric vehicles ahead of the phaseout of a US tax credit.",
+        "url": "https://www.ibtimes.com/tesla-car-sales-lifted-end-us-electric-auto-tax-credit-3785265",
+        "publishedAt": "2025-10-02T15:57:19Z",
+        "cleaned_text": "tesla car sales lifted end us electric auto tax credit tesla reported higher global thirdquarter auto deliveries thursday joining broad slate automakers seeing surge electric vehicles ahead phaseout us tax credit us ev chars",
+        "sentiment_polarity": 0.10416666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Technicshistory.com",
+        "author": "View all posts by technicshistory",
+        "title": "Microcomputers – The Second Wave: Toward a Mass Market",
+        "description": "In 1977, three new microcomputers appeared on the scene that broke free from the industry’s hobbyist roots: the Apple II, the Commodore PET, and the Tandy/Radio Shack TRS-80. Much later, in the 199…",
+        "url": "https://technicshistory.com/2025/10/03/microcomputers-the-second-wave-towards-a-mass-market/",
+        "publishedAt": "2025-10-03T00:51:26Z",
+        "cleaned_text": "microcomputers second wave toward mass market three new microcomputers appeared scene broke free industrys hobbyist roots apple ii commodore pet tandyradio shack trs much later chars",
+        "sentiment_polarity": 0.1340909090909091,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Mining Technology",
+        "author": "GlobalData",
+        "title": "China approves reserve reports of two lithium producers",
+        "description": "CATL and Gotion High Tech received the approval in Yichun in the southern Chinese province of Jiangxi.",
+        "url": "https://www.mining-technology.com/news/china-approves-reserve-reports-two-lithium-producers/",
+        "publishedAt": "2025-10-01T11:12:09Z",
+        "cleaned_text": "china approves reserve reports two lithium producers china approved reserve reports two lithium producers yichun providing relief market concerns potential output disruptions reported bloomberg move comes regulators chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Anusuya Lahiri",
+        "title": "Ras Al Khaimah Gets Its First Self-Driving Buses And Taxis Thanks To WeRide",
+        "description": "WeRide (NASDAQ:WRD) stock gained on Thursday as it launched its Robotaxi GXR and Robobus pilot services in partnership with the Ras Al Khaimah Transport...",
+        "url": "https://finance.yahoo.com/news/ras-al-khaimah-gets-first-104919491.html",
+        "publishedAt": "2025-10-02T10:49:19Z",
+        "cleaned_text": "ras al khaimah gets first selfdriving buses taxis thanks weride weride nasdaqwrd stock gained thursday launched robotaxi gxr robobus pilot services partnership ras al khaimah transport authority rakta marking first deploymen chars",
+        "sentiment_polarity": 0.2333333333333333,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Motorfinanceonline.com",
+        "author": "GlobalData",
+        "title": "Gilbarco Veeder-Root offloads operations in Europe to TSG",
+        "description": "The divestiture encompasses service operations in the UK, Finland, Denmark, Norway, Estonia, Sweden, Latvia and Lithuania.",
+        "url": "https://www.motorfinanceonline.com/news/gilbarco-veeder-europe-operations-tsg/",
+        "publishedAt": "2025-09-30T13:44:12Z",
+        "cleaned_text": "gilbarco veederroot offloads operations europe tsg vontier company gilbarco veederroot completed divestiture european service operations tsg provider mobility solutions first announced may transaction aligns gi chars",
+        "sentiment_polarity": 0.125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "BMW opens new Hungarian plant for series production of BMW iX3",
+        "description": "The Debrecen plant will start the mass production of the company's Gen6 high-voltage batteries.",
+        "url": "https://www.just-auto.com/news/bmw-group-hungary/",
+        "publishedAt": "2025-10-01T11:54:41Z",
+        "cleaned_text": "bmw opens new hungarian plant series production bmw ix bmw group inaugurated new vehicle manufacturing facility debrecen hungary plant set commence series production bmw ix first vehicle neue klasse late chars",
+        "sentiment_polarity": 0.05568181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "Toyota forms new investment subsidiary to boost mobility ventures",
+        "description": "Toyota Invention Partners will partner with early-stage start-ups in Japan.",
+        "url": "https://www.just-auto.com/news/toyota-investment-subsidiary/",
+        "publishedAt": "2025-09-30T14:55:54Z",
+        "cleaned_text": "toyota forms new investment subsidiary boost mobility ventures toyota motor corporation established new investment entity toyota invention partners tip capital injection ybn tip operate fully owned subsidiary chars",
+        "sentiment_polarity": 0.13636363636363635,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Retail-insight-network.com",
+        "author": "GlobalData",
+        "title": "Spinneys and Ayala form JV to launch supermarkets in Philippines",
+        "description": "Ayala will hold a 60% stake in the joint venture, while Spinneys will retain 40%.",
+        "url": "https://www.retail-insight-network.com/news/spinneys-ayala-jv-supermarkets-philippines/",
+        "publishedAt": "2025-10-01T14:55:51Z",
+        "cleaned_text": "spinneys ayala form jv launch supermarkets philippines spinneys fresh food supermarket chain based united arab emirates formed strategic joint venture jv filipino business group ayala establish stores philippines ayala chars",
+        "sentiment_polarity": 0.3,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "Toyota global vehicle sales rise just 1% in August",
+        "description": "Rebound in Japan stalls, following last year’s production stoppages.",
+        "url": "https://www.just-auto.com/news/toyota-global-vehicle-sales-rise-just-1-in-august/",
+        "publishedAt": "2025-09-30T09:21:07Z",
+        "cleaned_text": "toyota global vehicle sales rise august toyota motor corporation reported yearonyear rise global sales vehicles august including daihatsu hino subsidiaries driven increase overseas sale chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Bill Fischer, Contributor, \n Bill Fischer, Contributor\n https://www.forbes.com/sites/billfischer/",
+        "title": "Self-Renewing Organizations As Innovations",
+        "description": "Organizations are the vehicles we use for delivering new ideas into the market. Self-renewal is one way of ensuring that such activities retain their relevance.",
+        "url": "https://www.forbes.com/sites/billfischer/2025/09/29/self-renewing-organizations-as-innovations/",
+        "publishedAt": "2025-09-29T23:55:30Z",
+        "cleaned_text": "selfrenewing organizations innovations accept new product process even business model innovation innovation much technology humancentric organizations selfrenewing get chars",
+        "sentiment_polarity": 0.16818181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "BGR",
+        "author": "staff@bgr.com (Nichols deCourville)",
+        "title": "One Of The Most Expensive Electric Vehicles Shows What's Wrong With Luxury EVs",
+        "description": "The 2025 Mercedes-AMG EQS costs nearly $150,000, which is a lot of money, especially considering the issues with battery tech and depreciation.",
+        "url": "https://www.bgr.com/1977651/most-expensive-electric-vehicle-mercedes-amg-eqs-shows-whats-wrong-luxury-evs/",
+        "publishedAt": "2025-09-28T19:17:00Z",
+        "cleaned_text": "one expensive electric vehicles shows whats wrong luxury evs luxury electric vehicles evs something problem right probable future technologies resolve theory buying luxury ev winwin r chars",
+        "sentiment_polarity": -0.17857142857142858,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Mike Colias",
+        "title": "Exclusive-Ford, GM launch programs to extend use of $7,500 EV lease credit",
+        "description": "DETROIT (Reuters) -Ford and General Motors are racing to sign up car dealers for programs that would effectively extend the use of a $7,500 U.S. tax credit...",
+        "url": "https://finance.yahoo.com/news/exclusive-ford-gm-launch-programs-005126906.html",
+        "publishedAt": "2025-09-30T00:51:26Z",
+        "cleaned_text": "exclusiveford gm launch programs extend use ev lease credit mike colias detroit reuters ford general motors racing sign car dealers programs would effectively extend use us tax credit leases electric vehic chars",
+        "sentiment_polarity": 0.325,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Francisco Velasquez",
+        "title": "Detroit Mayor Duggan says tariffs are squeezing Michigan's auto industry",
+        "description": "Detroit Mayor Mike Duggan says Canadian trade disputes weigh on automakers while Michigan must modernize to attract AI investments",
+        "url": "https://finance.yahoo.com/news/detroit-mayor-duggan-says-tariffs-are-squeezing-michigans-auto-industry-162931418.html",
+        "publishedAt": "2025-10-01T16:29:31Z",
+        "cleaned_text": "detroit mayor duggan says tariffs squeezing michigans auto industry detroit mayor mike duggan said motor citys economy remains resilient warned tariffs starting hit automakers suppliers canadian tariffs issue duggan tol chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Fortune",
+        "author": "Kara Carlson, Bloomberg",
+        "title": "Tesla sales surge to record on rush to snag U.S. tax credit",
+        "description": "Tesla Inc. reported a surprise record quarter of vehicle sales as US consumers accelerated electric-car purchases before federal tax credits expired.",
+        "url": "https://fortune.com/2025/10/02/tesla-record-quarter-expiration-ev-tax-credit-elon-musk/",
+        "publishedAt": "2025-10-02T18:31:00Z",
+        "cleaned_text": "tesla sales surge record rush snag us tax credit tesla inc reported surprise record quarter vehicle sales us consumers accelerated electriccar purchases federal tax credits expiredthe company delivered vehicles worldwide chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "STEVE KARNOWSKI and MARC LEVY",
+        "title": "Regulators approve disputed $6.2B takeover of Minnesota Power by investment group",
+        "description": "Minnesota regulators voted unanimously Friday to approve an investment group's takeover of a power company over the objections of the state attorney general,...",
+        "url": "https://finance.yahoo.com/news/regulators-approve-disputed-6-2b-174708784.html",
+        "publishedAt": "2025-10-03T17:47:08Z",
+        "cleaned_text": "regulators approve disputed b takeover minnesota power investment group minneapolis ap minnesota regulators voted unanimously friday approve investment groups takeover power company objections state attorney general big industrial electrici chars",
+        "sentiment_polarity": 0.02500000000000001,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "German court overturns Volkswagen settlement approval in diesel scandal – report",
+        "description": "Under the agreement, Winterkorn was to pay €11.2m, while Stadler agreed to a €4.1m payment.",
+        "url": "https://www.just-auto.com/news/volkswagen-diesel-scandal/",
+        "publishedAt": "2025-10-01T08:50:55Z",
+        "cleaned_text": "german court overturns volkswagen settlement approval diesel scandal report volkswagen dealt legal setback germanys civil court ruled automaker appeal concerning dieselemissions scandal according bloomberg report feder chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "CNA",
+        "author": null,
+        "title": "China's BYD forecasts exports to top 20% of 2025 sales, SCMP reports",
+        "description": "HONG KONG: Chinese electric vehicle maker BYD Co forecast exports will make up about 20 per cent of its global sales this year helped by new model launches, the South China Morning Post reported on Monday (Sep 29).BYD forecasts 800,000 to 1 million deliveries…",
+        "url": "https://www.channelnewsasia.com/business/chinas-byd-forecasts-exports-top-20-2025-sales-scmp-reports-5374731",
+        "publishedAt": "2025-09-29T10:58:22Z",
+        "cleaned_text": "chinas byd forecasts exports top sales scmp reports hong kong chinese electric vehicle maker byd co forecast exports make per cent global sales year helped new model launches south china morning post reported chars",
+        "sentiment_polarity": 0.1590909090909091,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Bringatrailer.com",
+        "author": "bringatrailer",
+        "title": "LT1-Powered 1952 Willys-Overland CJ-3A 4-Speed",
+        "description": "This 1952 Willys-Overland CJ-3A was fitted with a 1995 Chevrolet 5.7-liter LT1 V8, a Muncie SM420 four-speed manual transmission, and a Toyota dual-range transfer case in 2000, at which point additional modifications were adapted. The seller acquired the truc…",
+        "url": "https://bringatrailer.com/listing/1952-willys-cj-3a-2/",
+        "publishedAt": "2025-09-30T17:22:22Z",
+        "cleaned_text": "ltpowered willysoverland cja speed willysoverland cja fitted chevrolet liter lt v muncie sm fourspeed manual transmission toyota dualrange transfer case point additio chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Bringatrailer.com",
+        "author": "bringatrailer",
+        "title": "1996 Ford Bronco Eddie Bauer 5-Speed at No Reserve",
+        "description": "This 1996 Ford Bronco Eddie Bauer is powered by a 5.8-liter V8 linked with a five-speed manual transmission and a dual-range transfer case. The truck is finished in Black Clearcoat over tan leather upholstery and is equipped with manually locking front hubs, …",
+        "url": "https://bringatrailer.com/listing/1996-ford-bronco-238/",
+        "publishedAt": "2025-10-01T17:48:03Z",
+        "cleaned_text": "ford bronco eddie bauer speed reserve ford bronco eddie bauer powered liter v linked fivespeed manual transmission dualrange transfer case truck finished black clearcoat tan leather u chars",
+        "sentiment_polarity": -0.16666666666666666,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Thomas Wasson",
+        "title": "UVeye expands AI vehicle inspections to heavy-duty fleets",
+        "description": "UVeye has expanded its automated inspection systems to support commercial fleets, including Class 6-8 trucks and buses. The new platform, specifically...",
+        "url": "https://tech.yahoo.com/transportation/articles/uveye-expands-ai-vehicle-inspections-211512198.html",
+        "publishedAt": "2025-10-02T21:15:12Z",
+        "cleaned_text": "uveye expands ai vehicle inspections heavyduty fleets uveye expanded automated inspection systems support commercial fleets including class trucks buses new platform specifically engineered trucking bus sector c chars",
+        "sentiment_polarity": 0.06818181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "Posco completes EV drive motor plant in Poland",
+        "description": "South Korean group aims to become key player in European EV supply chain.",
+        "url": "https://www.just-auto.com/news/posco-completes-ev-drive-motor-plant-in-poland/",
+        "publishedAt": "2025-10-03T09:10:55Z",
+        "cleaned_text": "posco completes ev drive motor plant poland posco international part south koreas steel chemicals conglomerate posco group announced completed construction new electric vehicle ev drive motor core plant brz chars",
+        "sentiment_polarity": 0.06818181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Ed Garsten, Senior Contributor, \n Ed Garsten, Senior Contributor\n https://www.forbes.com/sites/edgarsten/",
+        "title": "Wayve System Aims To Mimic Humans As Industry Finds New AI Uses",
+        "description": "AI is taking on new roles in providing vehicle safety, comfort and convenience. Wayve's AI system for autonomous vehicles attempts to emulate humans.",
+        "url": "https://www.forbes.com/sites/edgarsten/2025/09/29/wayve-system-aims-to-mimic-humans-as-industry-finds-new-ai-uses/",
+        "publishedAt": "2025-09-29T04:00:00Z",
+        "cleaned_text": "wayve system aims mimic humans industry finds new ai uses wayve aibased system aims emulate human behavior selfdriving nearly selfdriving vehicles system demonstrated detroit september ed garsten rainy monday dow chars",
+        "sentiment_polarity": 0.07878787878787878,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Trefis Team, Contributor, \n Trefis Team, Contributor\n https://www.forbes.com/sites/greatspeculations/people/trefis/",
+        "title": "A Good Week For Lithium Americas Stock. What's Next?",
+        "description": "The Thacker Pass project, one of the largest lithium reserves in North America, is at the forefront of this development. President Trump’s support...",
+        "url": "https://www.forbes.com/sites/greatspeculations/2025/09/29/a-good-week-for-lithium-americas-stock-whats-next/",
+        "publishedAt": "2025-09-29T09:30:00Z",
+        "cleaned_text": "good week lithium americas stock whats next canada photo illustration lithium americas corp logo seen displayed smartphone screen photo illustration thomas fullersopa imageslightrocket via getty image chars",
+        "sentiment_polarity": 0.35,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Norbert Michel, Contributor, \n Norbert Michel, Contributor\n https://www.forbes.com/sites/norbertmichel/",
+        "title": "From Utilities To Banks: A Path Toward Less Restrictive Regulation",
+        "description": "New Hampshire is fixing its electricity regulation, and financial regulators can learn from the example. Expanding a 2018 reform would greatly improve financial services.",
+        "url": "https://www.forbes.com/sites/norbertmichel/2025/09/30/from-utilities-to-banks-a-path-toward-less-restrictive-regulation/",
+        "publishedAt": "2025-09-30T15:24:50Z",
+        "cleaned_text": "utilities banks path toward less restrictive regulation power cord us dollar bills getty colleague travis fisher recently cowrote piece wall street journal utility reform new hampshire new hampshire story quite fam chars",
+        "sentiment_polarity": 0.026515151515151512,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Legalinsurrection.com",
+        "author": "Leslie Eastman",
+        "title": "California Pulls Plug on its Delusional Electric Truck Mandate",
+        "description": "This is one small win for Californians, and one big win for the rest of the country.\nThe post California Pulls Plug on its Delusional Electric Truck Mandate first appeared on Le·gal In·sur·rec·tion.",
+        "url": "https://legalinsurrection.com/2025/10/california-pulls-plug-on-its-delusional-electric-truck-mandate/",
+        "publishedAt": "2025-10-01T15:00:51Z",
+        "cleaned_text": "california pulls plug delusional electric truck mandate legal insurrection readers may recall among california electric vehicle mandates requirements trucks advanced clean fleet rules specifically chars",
+        "sentiment_polarity": 0.32222222222222224,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "TechNode",
+        "author": "TechNode Feed",
+        "title": "China Accounts for 68% of Global NEV Sales in Jan–Aug 2025, Industry Data Shows",
+        "description": "China contributed nearly 68% of global new energy vehicle (NEV) sales in the first eight months of 2025, according to Cui Dongshu, secretary-general of the China Passenger Car Association (CPCA). Worldwide, 13.82 million NEVs were sold during the period, repr…",
+        "url": "http://technode.com/2025/10/02/china-accounts-for-68-of-global-nev-sales-in-jan-aug-2025-industry-data-shows/",
+        "publishedAt": "2025-10-02T13:13:24Z",
+        "cleaned_text": "china accounts global nev sales janaug industry data shows china contributed nearly global new energy vehicle nev sales first eight months according cui dongshu secretarygeneral china passenger car association cpca wor chars",
+        "sentiment_polarity": 0.09659090909090909,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "9to5Toys",
+        "author": "Reinette LeJeune",
+        "title": "Save up to 28% on BougeRV’s portable electric coolers for any of your vehicles starting from $160 (Reg. $190+)",
+        "description": "Through its official Amazon storefront, BougeRV is offering up to 28% discounts on a lineup of 12V portable electric fridge/freezers, starting with the 23-Quart Portable Cooler at $159.99 shipped, with other 30, 42, and 53-quart sizes available below the fold…",
+        "url": "http://9to5toys.com/2025/09/30/bougerv-portable-electric-coolers-from-160/",
+        "publishedAt": "2025-09-30T16:27:46Z",
+        "cleaned_text": "save bougervs portable electric coolers vehicles starting reg official amazon storefront bougerv offering discounts lineup v portable electric fridgefreezers starting quart portable cooler shipped wi chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Nature.com",
+        "author": "Guanming Lao, Taras Khvorost, Antonio Macias Jr, Harry W. T. Morgan, Robert H. Lavroff, Ryan Choi, Haowen Zhou, Denis Usvyat, Guo-Zhu Zhu, Miguel A. García-Garibay, Anastassia N. Alexandrova, Eric R. Hudson, Wesley C. Campbell",
+        "title": "Bottom-up approach to making larger hydrocarbon molecules capable of optical cycling",
+        "description": "Alkaline-earth phenoxides show promise as optical cycling centres; however, their properties when connected to larger structures is unclear. Now it has been shown that their optical cycling remains efficient despite increasing molecular complexity, enabling t…",
+        "url": "https://www.nature.com/articles/s41557-025-01965-y",
+        "publishedAt": "2025-10-03T00:00:00Z",
+        "cleaned_text": "bottomup approach making larger hydrocarbon molecules capable optical cycling krantz p et al quantum engineers guide superconducting qubits appl phys rev article google scholar zwanenburg f et al silicon quantum electronics chars",
+        "sentiment_polarity": 0.1,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "Isuzu breaks ground on new US truck plant",
+        "description": "The facility aims to increase Isuzu sales in North America and replace exports from Japan.",
+        "url": "https://www.just-auto.com/news/isuzu-breaks-ground-on-new-us-truck-plant/",
+        "publishedAt": "2025-10-03T09:07:45Z",
+        "cleaned_text": "isuzu breaks ground new us truck plant isuzu motors held ground breaking ceremony new production facility us state south carolina japanese automaker looks strengthen market presence north american chars",
+        "sentiment_polarity": 0.06818181818181818,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Motorfinanceonline.com",
+        "author": "Alejandro Gonzalez",
+        "title": "EU’s reliance on Chinese EV battery tech deepens with CATL’s expansion in Spain",
+        "description": "Beijing’s CATL to deploy 2,000 workers for €4bn Spanish plant as EU faces skills gap and questions over technology transfer.",
+        "url": "https://www.motorfinanceonline.com/news/eus-reliance-on-chinese-ev-battery-tech-deepens-with-catls-expansion-in-spain/",
+        "publishedAt": "2025-09-30T12:28:33Z",
+        "cleaned_text": "eus reliance chinese ev battery tech deepens catls expansion spain europes dependence chinese electric vehicle technology tightening battery giant catl prepares send workers spain build bn plant stellantis financial times reporte chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "PC Gamer",
+        "author": "Jess Kinghorn",
+        "title": "Nonprofit turned investment magnet OpenAI is now valued at $500 billion",
+        "description": "But is AI a bubble that's about to burst?",
+        "url": "https://www.pcgamer.com/software/ai/nonprofit-turned-investment-magnet-openai-is-now-valued-at-usd500-billion/",
+        "publishedAt": "2025-10-02T15:19:02Z",
+        "cleaned_text": "nonprofit turned investment magnet openai valued billion openai company ever seems go big comes matters money chatgpt stewards latest valuation placing estimated worth billion thats billion ju chars",
+        "sentiment_polarity": 0.26666666666666666,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Biztoc.com",
+        "author": "wsj.com",
+        "title": "Why General Motors Boss Mary Barra Is Slamming the Brakes on Lofty EV Ambitions",
+        "description": "Falling consumer demand and shriveling government support undermine GM’s all-electric plans.",
+        "url": "https://biztoc.com/x/dbeb69626278fcbe",
+        "publishedAt": "2025-09-30T01:08:44Z",
+        "cleaned_text": "general motors boss mary barra slamming brakes lofty ev ambitions falling consumer demand shriveling government support undermine gms allelectric plans story appeared wsjcom",
+        "sentiment_polarity": 0.05000000000000002,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Adam Sarhan, Contributor, \n Adam Sarhan, Contributor\n https://www.forbes.com/sites/adamsarhan/",
+        "title": "The 10 Strongest-Performing Mega-Cap Stocks Of 2025",
+        "description": "The 10 Strongest-Performing Mega-Cap Stocks Of 2025. Here's a look at the 10 strongest percent change year to date stocks in 2025.",
+        "url": "https://www.forbes.com/sites/adamsarhan/2025/09/30/the-10-strongest-performing-mega-cap-stocks-of-2025/",
+        "publishedAt": "2025-09-30T17:53:23Z",
+        "cleaned_text": "strongestperforming megacap stocks washington dc april cofounder ceo palantir technologies alex karp speaks onstage jacob helberg hill amp valley forum april washington dc photo b chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Hugh McIntyre, Senior Contributor, \n Hugh McIntyre, Senior Contributor\n https://www.forbes.com/sites/hughmcintyre/",
+        "title": "Benson Boone’s Grammy Snub May Soon Be Rectified",
+        "description": "After a Best New Artist nod in 2025, Benson Boone may score multiple 2026 Grammy nominations with American Heart and its singles “Mystical Magical” and more.",
+        "url": "https://www.forbes.com/sites/hughmcintyre/2025/10/01/benson-boones-grammy-snub-may-soon-be-rectified/",
+        "publishedAt": "2025-10-01T12:30:00Z",
+        "cleaned_text": "benson boones grammy snub may soon rectified best new artist nod benson boone may score multiple grammy nominations american heart singles mystical magical los angeles february benson boone chars",
+        "sentiment_polarity": 0.32727272727272727,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Forbes",
+        "author": "Danielle Chemtob, Forbes Staff, \n Danielle Chemtob, Forbes Staff\n https://www.forbes.com/sites/daniellechemtob/",
+        "title": "Forbes Daily: Tesla’s Record Vehicle Deliveries Could Be Short-Lived",
+        "description": "Today’s Forbes Daily covers a potential tariff bailout for farmers, Berkshire Hathaway's biggest deal in years, what the shutdown means for air travelers and more.",
+        "url": "https://www.forbes.com/sites/daniellechemtob/2025/10/03/forbes-daily-teslas-record-vehicle-deliveries-could-be-short-lived/",
+        "publishedAt": "2025-10-03T12:04:33Z",
+        "cleaned_text": "forbes daily teslas record vehicle deliveries could shortlived grateful choose start day forbes daily new newsletter forbes pm end day forbes newsletter arrive weekday evenin chars",
+        "sentiment_polarity": 0.04545454545454545,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "CFO Dive",
+        "author": "Grace Noto",
+        "title": "Stellantis appoints new CFO in latest leadership shakeup",
+        "description": "GE alum Joao Laranjo will take the financial reins as Stellantis looks to recover from a “rough period” during its first half, when the company saw tariff...",
+        "url": "https://www.cfodive.com/news/stellantis-appoints-new-cfo-latest-leadership-shakeup-tariff-auto/761404/",
+        "publishedAt": "2025-09-29T15:11:11Z",
+        "cleaned_text": "stellantis appoints new cfo latest leadership shakeup story originally published cfo dive receive daily news insights subscribe free daily cfo dive newsletter european automaker stellantis appointed general electri chars",
+        "sentiment_polarity": 0.18267045454545452,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Naturalnews.com",
+        "author": "Lance D Johnson",
+        "title": "U.S. government acquires lithium mine in Nevada to spearhead domestic lithium production",
+        "description": "In the vast, silent expanse of Nevada’s high desert, a dusty pass named Thacker has become the unlikely epicenter of a national transformation. Here, beneath the scrub and sun, lies a treasure not of gold or silver, but of a silvery-white metal that has come …",
+        "url": "https://www.naturalnews.com/2025-10-02-u-s-government-acquires-lithium-mine-in-nevada.html",
+        "publishedAt": "2025-10-02T06:00:00Z",
+        "cleaned_text": "us government acquires lithium mine nevada spearhead domestic lithium production vast silent expanse nevadas high desert dusty pass named thacker become unlikely epicenter national transformation beneath scrub sun lies treasure chars",
+        "sentiment_polarity": -0.12333333333333334,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Crazystupidtech.com",
+        "author": null,
+        "title": "iRobot Founder: Don't Believe the (AI and Robotics) Hype",
+        "description": "Rodney Brooks, co-founder of three robotic companies and an AI guru has a pragmatic and honest opinions about the state of AI and Robotics. An interview!",
+        "url": "https://crazystupidtech.com/2025/09/29/irobot-founder-dont-believe-the-ai-robotics-hype/",
+        "publishedAt": "2025-09-29T20:19:08Z",
+        "cleaned_text": "irobot founder dont believe ai robotics hype every often find middle massive technological wave starts upend presumptions ideas past present future waves come excessop chars",
+        "sentiment_polarity": -0.05,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Emi Tanimoto",
+        "title": "BYD Brings Price War to Japan in Bid to Win Over Customers",
+        "description": "The automaker sold just 5,300 vehicles between January 2023 and June this year despite opening its 45th sales location in Japan, introducing a fourth EV...",
+        "url": "https://finance.yahoo.com/news/byd-brings-price-war-japan-220000011.html",
+        "publishedAt": "2025-09-28T22:00:00Z",
+        "cleaned_text": "byd brings price war japan bid win customers byd co vehicles parking lot arriving port yokohama japan bloomberg two years byd cos highprofile foray japanese market chinese electric veh chars",
+        "sentiment_polarity": 0.26666666666666666,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Sporting News",
+        "author": "Mike Moraitis",
+        "title": "Jerry Jones shares true feelings about Micah Parsons' return to Dallas ending in a tie",
+        "description": "Dallas Cowboys owner and general manager shared his reaction to the result of the Week 4 game against Micah Parsons and the Green Bay Packers, a contest which ended in a tie.",
+        "url": "https://www.sportingnews.com/us/nfl/dallas-cowboys/news/jerry-jones-shares-true-feelings-micah-parsons-return-dallas-tie/6b694583b6a5767ccd00c351",
+        "publishedAt": "2025-09-29T04:46:55Z",
+        "cleaned_text": "jerry jones shares true feelings micah parsons return dallas ending tie week game dallas cowboys green bay packers probably highly anticipated contest entire slate weekend return micah parsons dallas chars",
+        "sentiment_polarity": -0.01800000000000001,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Simply Wall St",
+        "title": "Discovering Hanall Biopharma And Two Other Asian Stocks Estimated Below Intrinsic Value",
+        "description": "As global markets navigate a period of cautious investor sentiment and mixed economic signals, Asian stock markets have shown resilience, with some indices...",
+        "url": "https://finance.yahoo.com/news/discovering-hanall-biopharma-two-other-043755473.html",
+        "publishedAt": "2025-10-03T04:37:55Z",
+        "cleaned_text": "discovering hanall biopharma two asian stocks estimated intrinsic value global markets navigate period cautious investor sentiment mixed economic signals asian stock markets shown resilience indices recording gains despite broader uncertainti chars",
+        "sentiment_polarity": 0.04,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "CNA",
+        "author": null,
+        "title": "Exclusive-AI data analytics startup Dataiku picked banks for US IPO, sources say",
+        "description": "Dataiku, an artificial intelligence data analytics startup, has hired investment banks to push ahead with an initial public offering, according to people familiar with the matter. The New York-based company has hired Morgan Stanley, Citigroup and other banks …",
+        "url": "https://www.channelnewsasia.com/business/exclusive-ai-data-analytics-startup-dataiku-picked-banks-us-ipo-sources-say-5380466",
+        "publishedAt": "2025-10-01T17:08:02Z",
+        "cleaned_text": "exclusiveai data analytics startup dataiku picked banks us ipo sources say dataiku artificial intelligence data analytics startup hired investment banks push ahead initial public offering according people familiar matter new yorkbase chars",
+        "sentiment_polarity": -0.017727272727272723,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "ABC News",
+        "author": "MARC LEVY Associated Press",
+        "title": "Federal safety board tells Philadelphia's mass transit agency to shelve railcars implicated in fires",
+        "description": "Federal transportation officials want Philadelphia’s mass transit agency to shelve an electric railcar model that's heavily used in its regional rail fleet until it figures out how to stop them from catching fire",
+        "url": "https://abcnews.go.com/Technology/wireStory/federal-safety-board-tells-philadelphias-mass-transit-agency-126136627",
+        "publishedAt": "2025-10-01T23:09:59Z",
+        "cleaned_text": "federal safety board tells philadelphias mass transit agency shelve railcars implicated fires harrisburg pa federal transportation safety officials told philadelphias mass transit agency week shelve aging electric railcar model heavily used regional chars",
+        "sentiment_polarity": -0.30000000000000004,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Sourcing Journal",
+        "author": "Glenn Taylor",
+        "title": "CSX Replaces CEO Amid Merger Pressure from Activist Investor",
+        "description": "The leadership shakeup comes as the planned Union Pacific-Norfolk Southern merger fuels speculation that CSX may need a partner to stay competitive.",
+        "url": "https://sourcingjournal.com/topics/logistics/csx-replaces-ceo-joseph-hinrichs-steve-angel-merger-pressure-activist-investor-ancora-class-i-railroad-1234782116/",
+        "publishedAt": "2025-09-30T17:12:14Z",
+        "cleaned_text": "csx replaces ceo amid merger pressure activist investor csx ceo president joseph hinrichs class railroad weeks activist investor called company either change leadership consider merger railroads board chars",
+        "sentiment_polarity": 0.0,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Just-auto.com",
+        "author": "GlobalData",
+        "title": "Mercedes-Benz, Momenta co-develop next-gen ADAS",
+        "description": "New China-tailored system to feature for the first time in new CLA.",
+        "url": "https://www.just-auto.com/news/mercedes-benz-momenta-co-develop-next-gen-adas/",
+        "publishedAt": "2025-09-29T09:01:39Z",
+        "cleaned_text": "mercedesbenz momenta codevelop nextgen adas mercedesbenz plans launch new battery electric vehicle bev model china featuring advanced driverassist system adas jointly developed chinese aibased autonomous driving technolo chars",
+        "sentiment_polarity": 0.20727272727272728,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Thefly.com",
+        "author": null,
+        "title": "General Dynamics Electric Boat awarded $642M for Virginia-class submarine work",
+        "description": "See the rest of the story here.\n\nthefly.com provides the latest financial news as it breaks. Known as a leader in market intelligence, The Fly's real-time, streaming news feed keeps individual investors, professional money managers, active traders, and corpor…",
+        "url": "https://thefly.com/permalinks/entry.php/id4204005/GD-General-Dynamics-Electric-Boat-awarded-M-for-Virginiaclass-submarine-work",
+        "publishedAt": "2025-09-28T21:06:24Z",
+        "cleaned_text": "general dynamics electric boat awarded virginiaclass submarine work see rest story theflycom provides latest financial news breaks known leader market intelligence flys realtime streaming news feed keeps individual investors professional money managers active traders corpor",
+        "sentiment_polarity": 0.08611111111111112,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "G. Brian Davis",
+        "title": "5 Crossovers To Buy in 2025 That Should Last at Least 15 Years",
+        "description": "For drivers looking for a crossover to last at least 15 years, which models offer the best reliability and longevity?",
+        "url": "https://autos.yahoo.com/deals-and-buying-guides/articles/5-crossovers-buy-2025-last-170053720.html",
+        "publishedAt": "2025-09-28T17:00:53Z",
+        "cleaned_text": "crossovers buy last least years crossover suvs offer best worlds many drivers budget built single frame body like car combine smooth drive greater fuel efficiency car hig chars",
+        "sentiment_polarity": 0.2897959183673469,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Jeff Luse",
+        "title": "The White House Thinks Taking Partial Ownership of a Canadian Mining Company Will Reduce the National Debt",
+        "description": "Trump's deal with a lithium mine in Nevada follows similar \"creative deals\" with Intel and U.S. Steel.",
+        "url": "https://finance.yahoo.com/news/white-house-thinks-taking-partial-210404732.html",
+        "publishedAt": "2025-10-02T21:04:04Z",
+        "cleaned_text": "white house thinks taking partial ownership canadian mining company reduce national debt illustration eddie marshall midjourney since reelected president donald trump falsely claimed tariffs reduce national debt trump taking marketing pitch sel chars",
+        "sentiment_polarity": -0.1666666666666667,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Yahoo Entertainment",
+        "author": "Kirsten Korosec",
+        "title": "TechCrunch Mobility: Self-driving trucks startup Kodiak goes public and a shake-up at Hyundai’s Supernal",
+        "description": "Welcome back to TechCrunch Mobility — your central hub for news and insights on the future of transportation.",
+        "url": "https://finance.yahoo.com/news/techcrunch-mobility-self-driving-trucks-160100799.html",
+        "publishedAt": "2025-09-28T16:01:00Z",
+        "cleaned_text": "techcrunch mobility selfdriving trucks startup kodiak goes public shakeup hyundais supernal image creditsmichael nagle bloomberg getty images welcome back techcrunch mobility central hub news insights future transportation get inbox sign chars",
+        "sentiment_polarity": 0.16,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Legalinsurrection.com",
+        "author": "Leslie Eastman",
+        "title": "Say “Goodbye” to the EV Tax Credit and “Hello” to Market Forces",
+        "description": "The EV market as long been supported by hope, skilled marketing, and a $7500 tax credit that disappears on October 1.\nThe post Say “Goodbye” to the EV Tax Credit and “Hello” to Market Forces first appeared on Le·gal In·sur·rec·tion.",
+        "url": "https://legalinsurrection.com/2025/09/say-goodbye-to-the-ev-tax-credit-and-hello-to-market-forces/",
+        "publishedAt": "2025-09-30T23:00:19Z",
+        "cleaned_text": "say goodbye ev tax credit hello market forces green energy cultists ready get hit dose reality electric vehicle ev market long supported hope skilled marketing tax credit disappears chars",
+        "sentiment_polarity": 0.1125,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "The Daily Caller",
+        "author": "Audrey Streb",
+        "title": "Major Auto Companies Reportedly Race To Save Sunsetting Tax Credit For Green Boondoggles",
+        "description": "As an EV tax credit sunsets on Tuesday, several major auto companies are reportedly rushing to enlist dealers in programs that would extend the credit.",
+        "url": "https://dailycaller.com/2025/09/30/major-auto-companies-reportedly-race-to-save-sunsetting-tax-credit-for-green-boondoggles/",
+        "publishedAt": "2025-09-30T17:18:39Z",
+        "cleaned_text": "major auto companies reportedly race save sunsetting tax credit green boondoggles several major auto companies rushing enlist dealers programs would effectively extend electric vehicle ev tax credit help secure buyers sunsets tuesday chars",
+        "sentiment_polarity": 0.15416666666666665,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "Aero-news.net",
+        "author": null,
+        "title": "Airborne Affordable Flyers 10.02.25: MOSAIC Start Date, AFE25 Tickets, ePulitzer",
+        "description": "Also: Bristell Receives Part 23, Sonex Highwing Webinar, AV-30-C Update, MOSAIC Consultancy The GA community is eagerly anticipating the date that marks the beginning of a new era for many pilots: October 22, 2025. That is when the long-awaited Modernization …",
+        "url": "https://www.aero-news.net/index.cfm?do=main.textpost&id=C9DC4BC2-1032-44A5-9E33-9289AC767321",
+        "publishedAt": "2025-10-03T17:11:43Z",
+        "cleaned_text": "airborne affordable flyers mosaic start date afe tickets epulitzer ga community eagerly anticipating date marks beginning new era many pilots october longawaited modernization special airworthiness certi chars",
+        "sentiment_polarity": 0.33116883116883117,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    },
+    {
+        "source": "International Business Times",
+        "author": "Olivia Harper",
+        "title": "USA Rare Earth Shares Jump On Report Of White House Talks",
+        "description": "USA Rare Earth is advancing two major projects of its own: a rare earths mine in Sierra Blanca, Texas, and a neodymium magnet manufacturing facility in Stillwater, Oklahoma, slated to begin commercial operations in the first half of 2026.",
+        "url": "https://www.ibtimes.com/usa-rare-earth-shares-jump-report-white-house-talks-3785451",
+        "publishedAt": "2025-10-03T11:16:01Z",
+        "cleaned_text": "usa rare earth shares jump report white house talks shares usa rare earth climbed sharply friday chief executive said company engaged close discussions white house fueling expectations potential supply deal und chars",
+        "sentiment_polarity": 0.07916666666666666,
+        "esg_themes_identified": {
+            "environmental": false,
+            "social": false,
+            "governance": false
+        },
+        "environmental_sentiment_flag": "neutral_or_no_event",
+        "social_sentiment_flag": "neutral_or_no_event",
+        "governance_sentiment_flag": "neutral_or_no_event"
+    }
+]
